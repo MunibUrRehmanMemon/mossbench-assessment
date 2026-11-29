@@ -1,0 +1,6 @@
+id,group,status,correct,expected,answer,question_kind,cache_allowed,ttft_ms,total_ms,sdk_retrieval_ms,provider_model,cached_input_tokens,rank,rr,provider_schema_passed,local_schema_valid,expected_terminal,cost_usd,error
+public-static,tasks-answer,completed,False,Example Domain,This domain is for use in documentation examples without needing permission. This is not a service; avoid relying on it for testing and monitoring purposes.,,,,23913.53,,moss-balanced,,,,True,True,completed,0.056353,
+public-navigation,tasks-answer,completed,True,It's Only the Himalayas,It's Only the Himalayas,,,,18750.22,,moss-balanced,,,,True,True,completed,0.055231,
+public-abstention,tasks-answer,completed,True,UNKNOWN,UNKNOWN,,,,18917.96,,moss-balanced,,,,True,True,completed,0.05924,
+public-dynamic,tasks-answer,completed,True,Hello World!,Hello World!,,,,20958.0,,moss-balanced,,,,True,True,completed,0.052345,
+public-deadline,tasks-limit-probe,error,False,Hello World!,,,,,249.73,,,,,,,,failed,,"{""type"": ""invalid_request_error"", ""http_status"": 400, ""code"": ""invalid_request_error"", ""message"": ""limits.max_runtime_seconds must be a number from 60 to 7200""}"

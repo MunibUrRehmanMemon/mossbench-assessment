@@ -1,0 +1,27 @@
+{
+  "run_id": "20261129T023850Z-f35ea9",
+  "origin": "Unchanged attached scaffold; one request per cache setting",
+  "prompt": "Return exactly the word ORBIT.",
+  "records": [
+    {
+      "id": "latency-False-0",
+      "status": "ok",
+      "cache_allowed": false,
+      "answer": "ORBIT",
+      "correct": true,
+      "ttft_ms": 1397.28,
+      "total_ms": 1406.17,
+      "observed_model": "moss/fastlane-1"
+    },
+    {
+      "id": "latency-True-0",
+      "status": "ok",
+      "cache_allowed": true,
+      "answer": "ORBIT",
+      "correct": true,
+      "ttft_ms": 676.35,
+      "total_ms": 691.71,
+      "observed_model": "moss/fastlane-1"
+    }
+  ]
+}

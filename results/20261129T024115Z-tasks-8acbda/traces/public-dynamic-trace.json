@@ -1,0 +1,29 @@
+{
+  "source": "Moss SDK tasks.trace()",
+  "kind": "projected timeline",
+  "reported_step_count": 3,
+  "screenshot_count": 1,
+  "timeline": [
+    {
+      "step": 1,
+      "seconds_since_first_recorded_event": 0.0,
+      "kind": "tool",
+      "tool": "skill",
+      "site": null
+    },
+    {
+      "step": 2,
+      "seconds_since_first_recorded_event": 11.917,
+      "kind": "tool",
+      "tool": "browser_execute",
+      "site": "the-internet.herokuapp.com"
+    },
+    {
+      "step": 3,
+      "seconds_since_first_recorded_event": 12.885,
+      "kind": "text",
+      "tool": null,
+      "site": null
+    }
+  ]
+}

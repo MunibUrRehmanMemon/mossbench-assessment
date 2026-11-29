@@ -1,0 +1,35 @@
+{
+  "run_id": "20261129T024917Z-tasks-fdfe29",
+  "mode": "tasks",
+  "repeats": 2,
+  "questions": 6,
+  "task_count": 2,
+  "task_case": [
+    "public-static-missing",
+    "public-budget",
+    "public-cancel"
+  ],
+  "inference_model": "moss/fastlane-1",
+  "task_model": "provider default",
+  "rag_interval_s": 2.2,
+  "keyword_context_control": false,
+  "python": "3.14.7",
+  "os": "Windows",
+  "moss_sdk": "1.26.0",
+  "harness_sha256": "a075d2b5ae575f3b530785af3d0c52147dc98957665d802e97a4885bd867b810",
+  "operator_observed_pre_batch_balance_usd": 9.69,
+  "task_model_cost_limit_usd": 0.15,
+  "task_limits_exclude_other_possible_charges": true,
+  "task_schema": {
+    "type": "object",
+    "properties": {
+      "answer": {
+        "type": "string"
+      }
+    },
+    "required": [
+      "answer"
+    ],
+    "additionalProperties": false
+  }
+}

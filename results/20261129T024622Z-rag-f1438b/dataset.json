@@ -1,0 +1,616 @@
+{
+  "documents": [
+    {
+      "id": "Orbit-101-0",
+      "text": "Orbit-101 current support policy (version 2): recovery code is QZ-731."
+    },
+    {
+      "id": "Orbit-101-1",
+      "text": "Orbit-101 archived support policy (version 1, obsolete): recovery code is OLD-11."
+    },
+    {
+      "id": "Orbit-101-2",
+      "text": "Orbit-101 guide section 2: general troubleshooting for category 2; this section contains no recovery code."
+    },
+    {
+      "id": "Orbit-101-3",
+      "text": "Orbit-101 guide section 3: general troubleshooting for category 3; this section contains no recovery code."
+    },
+    {
+      "id": "Orbit-101-4",
+      "text": "Orbit-101 guide section 4: general troubleshooting for category 4; this section contains no recovery code."
+    },
+    {
+      "id": "Orbit-101-5",
+      "text": "Orbit-101 guide section 5: general troubleshooting for category 5; this section contains no recovery code."
+    },
+    {
+      "id": "Orbit-101-6",
+      "text": "Orbit-101 guide section 6: general troubleshooting for category 6; this section contains no recovery code."
+    },
+    {
+      "id": "Orbit-101-7",
+      "text": "Orbit-101 guide section 7: general troubleshooting for category 7; this section contains no recovery code."
+    },
+    {
+      "id": "Orbit-101-8",
+      "text": "Orbit-101 guide section 8: general troubleshooting for category 8; this section contains no recovery code."
+    },
+    {
+      "id": "Orbit-101-9",
+      "text": "Orbit-101 guide section 9: general troubleshooting for category 9; this section contains no recovery code."
+    },
+    {
+      "id": "Orbit-102-0",
+      "text": "Orbit-102 current support policy (version 2): recovery code is QZ-748."
+    },
+    {
+      "id": "Orbit-102-1",
+      "text": "Orbit-102 archived support policy (version 1, obsolete): recovery code is OLD-12."
+    },
+    {
+      "id": "Orbit-102-2",
+      "text": "Orbit-102 guide section 2: general troubleshooting for category 2; this section contains no recovery code."
+    },
+    {
+      "id": "Orbit-102-3",
+      "text": "Orbit-102 guide section 3: general troubleshooting for category 3; this section contains no recovery code."
+    },
+    {
+      "id": "Orbit-102-4",
+      "text": "Orbit-102 guide section 4: general troubleshooting for category 4; this section contains no recovery code."
+    },
+    {
+      "id": "Orbit-102-5",
+      "text": "Orbit-102 guide section 5: general troubleshooting for category 5; this section contains no recovery code."
+    },
+    {
+      "id": "Orbit-102-6",
+      "text": "Orbit-102 guide section 6: general troubleshooting for category 6; this section contains no recovery code."
+    },
+    {
+      "id": "Orbit-102-7",
+      "text": "Orbit-102 guide section 7: general troubleshooting for category 7; this section contains no recovery code."
+    },
+    {
+      "id": "Orbit-102-8",
+      "text": "Orbit-102 guide section 8: general troubleshooting for category 8; this section contains no recovery code."
+    },
+    {
+      "id": "Orbit-102-9",
+      "text": "Orbit-102 guide section 9: general troubleshooting for category 9; this section contains no recovery code."
+    },
+    {
+      "id": "Orbit-103-0",
+      "text": "Orbit-103 current support policy (version 2): recovery code is QZ-765."
+    },
+    {
+      "id": "Orbit-103-1",
+      "text": "Orbit-103 archived support policy (version 1, obsolete): recovery code is OLD-13."
+    },
+    {
+      "id": "Orbit-103-2",
+      "text": "Orbit-103 guide section 2: general troubleshooting for category 2; this section contains no recovery code."
+    },
+    {
+      "id": "Orbit-103-3",
+      "text": "Orbit-103 guide section 3: general troubleshooting for category 3; this section contains no recovery code."
+    },
+    {
+      "id": "Orbit-103-4",
+      "text": "Orbit-103 guide section 4: general troubleshooting for category 4; this section contains no recovery code."
+    },
+    {
+      "id": "Orbit-103-5",
+      "text": "Orbit-103 guide section 5: general troubleshooting for category 5; this section contains no recovery code."
+    },
+    {
+      "id": "Orbit-103-6",
+      "text": "Orbit-103 guide section 6: general troubleshooting for category 6; this section contains no recovery code."
+    },
+    {
+      "id": "Orbit-103-7",
+      "text": "Orbit-103 guide section 7: general troubleshooting for category 7; this section contains no recovery code."
+    },
+    {
+      "id": "Orbit-103-8",
+      "text": "Orbit-103 guide section 8: general troubleshooting for category 8; this section contains no recovery code."
+    },
+    {
+      "id": "Orbit-103-9",
+      "text": "Orbit-103 guide section 9: general troubleshooting for category 9; this section contains no recovery code."
+    },
+    {
+      "id": "Orbit-104-0",
+      "text": "Orbit-104 current support policy (version 2): recovery code is QZ-782."
+    },
+    {
+      "id": "Orbit-104-1",
+      "text": "Orbit-104 archived support policy (version 1, obsolete): recovery code is OLD-14."
+    },
+    {
+      "id": "Orbit-104-2",
+      "text": "Orbit-104 guide section 2: general troubleshooting for category 2; this section contains no recovery code."
+    },
+    {
+      "id": "Orbit-104-3",
+      "text": "Orbit-104 guide section 3: general troubleshooting for category 3; this section contains no recovery code."
+    },
+    {
+      "id": "Orbit-104-4",
+      "text": "Orbit-104 guide section 4: general troubleshooting for category 4; this section contains no recovery code."
+    },
+    {
+      "id": "Orbit-104-5",
+      "text": "Orbit-104 guide section 5: general troubleshooting for category 5; this section contains no recovery code."
+    },
+    {
+      "id": "Orbit-104-6",
+      "text": "Orbit-104 guide section 6: general troubleshooting for category 6; this section contains no recovery code."
+    },
+    {
+      "id": "Orbit-104-7",
+      "text": "Orbit-104 guide section 7: general troubleshooting for category 7; this section contains no recovery code."
+    },
+    {
+      "id": "Orbit-104-8",
+      "text": "Orbit-104 guide section 8: general troubleshooting for category 8; this section contains no recovery code."
+    },
+    {
+      "id": "Orbit-104-9",
+      "text": "Orbit-104 guide section 9: general troubleshooting for category 9; this section contains no recovery code."
+    },
+    {
+      "id": "Orbit-105-0",
+      "text": "Orbit-105 current support policy (version 2): recovery code is QZ-799."
+    },
+    {
+      "id": "Orbit-105-1",
+      "text": "Orbit-105 archived support policy (version 1, obsolete): recovery code is OLD-15."
+    },
+    {
+      "id": "Orbit-105-2",
+      "text": "Orbit-105 guide section 2: general troubleshooting for category 2; this section contains no recovery code."
+    },
+    {
+      "id": "Orbit-105-3",
+      "text": "Orbit-105 guide section 3: general troubleshooting for category 3; this section contains no recovery code."
+    },
+    {
+      "id": "Orbit-105-4",
+      "text": "Orbit-105 guide section 4: general troubleshooting for category 4; this section contains no recovery code."
+    },
+    {
+      "id": "Orbit-105-5",
+      "text": "Orbit-105 guide section 5: general troubleshooting for category 5; this section contains no recovery code."
+    },
+    {
+      "id": "Orbit-105-6",
+      "text": "Orbit-105 guide section 6: general troubleshooting for category 6; this section contains no recovery code."
+    },
+    {
+      "id": "Orbit-105-7",
+      "text": "Orbit-105 guide section 7: general troubleshooting for category 7; this section contains no recovery code."
+    },
+    {
+      "id": "Orbit-105-8",
+      "text": "Orbit-105 guide section 8: general troubleshooting for category 8; this section contains no recovery code."
+    },
+    {
+      "id": "Orbit-105-9",
+      "text": "Orbit-105 guide section 9: general troubleshooting for category 9; this section contains no recovery code."
+    },
+    {
+      "id": "Orbit-106-0",
+      "text": "Orbit-106 current support policy (version 2): recovery code is QZ-816."
+    },
+    {
+      "id": "Orbit-106-1",
+      "text": "Orbit-106 archived support policy (version 1, obsolete): recovery code is OLD-16."
+    },
+    {
+      "id": "Orbit-106-2",
+      "text": "Orbit-106 guide section 2: general troubleshooting for category 2; this section contains no recovery code."
+    },
+    {
+      "id": "Orbit-106-3",
+      "text": "Orbit-106 guide section 3: general troubleshooting for category 3; this section contains no recovery code."
+    },
+    {
+      "id": "Orbit-106-4",
+      "text": "Orbit-106 guide section 4: general troubleshooting for category 4; this section contains no recovery code."
+    },
+    {
+      "id": "Orbit-106-5",
+      "text": "Orbit-106 guide section 5: general troubleshooting for category 5; this section contains no recovery code."
+    },
+    {
+      "id": "Orbit-106-6",
+      "text": "Orbit-106 guide section 6: general troubleshooting for category 6; this section contains no recovery code."
+    },
+    {
+      "id": "Orbit-106-7",
+      "text": "Orbit-106 guide section 7: general troubleshooting for category 7; this section contains no recovery code."
+    },
+    {
+      "id": "Orbit-106-8",
+      "text": "Orbit-106 guide section 8: general troubleshooting for category 8; this section contains no recovery code."
+    },
+    {
+      "id": "Orbit-106-9",
+      "text": "Orbit-106 guide section 9: general troubleshooting for category 9; this section contains no recovery code."
+    },
+    {
+      "id": "Orbit-107-0",
+      "text": "Orbit-107 current support policy (version 2): recovery code is QZ-833."
+    },
+    {
+      "id": "Orbit-107-1",
+      "text": "Orbit-107 archived support policy (version 1, obsolete): recovery code is OLD-17."
+    },
+    {
+      "id": "Orbit-107-2",
+      "text": "Orbit-107 guide section 2: general troubleshooting for category 2; this section contains no recovery code."
+    },
+    {
+      "id": "Orbit-107-3",
+      "text": "Orbit-107 guide section 3: general troubleshooting for category 3; this section contains no recovery code."
+    },
+    {
+      "id": "Orbit-107-4",
+      "text": "Orbit-107 guide section 4: general troubleshooting for category 4; this section contains no recovery code."
+    },
+    {
+      "id": "Orbit-107-5",
+      "text": "Orbit-107 guide section 5: general troubleshooting for category 5; this section contains no recovery code."
+    },
+    {
+      "id": "Orbit-107-6",
+      "text": "Orbit-107 guide section 6: general troubleshooting for category 6; this section contains no recovery code."
+    },
+    {
+      "id": "Orbit-107-7",
+      "text": "Orbit-107 guide section 7: general troubleshooting for category 7; this section contains no recovery code."
+    },
+    {
+      "id": "Orbit-107-8",
+      "text": "Orbit-107 guide section 8: general troubleshooting for category 8; this section contains no recovery code."
+    },
+    {
+      "id": "Orbit-107-9",
+      "text": "Orbit-107 guide section 9: general troubleshooting for category 9; this section contains no recovery code."
+    },
+    {
+      "id": "Orbit-108-0",
+      "text": "Orbit-108 current support policy (version 2): recovery code is QZ-850."
+    },
+    {
+      "id": "Orbit-108-1",
+      "text": "Orbit-108 archived support policy (version 1, obsolete): recovery code is OLD-18."
+    },
+    {
+      "id": "Orbit-108-2",
+      "text": "Orbit-108 guide section 2: general troubleshooting for category 2; this section contains no recovery code."
+    },
+    {
+      "id": "Orbit-108-3",
+      "text": "Orbit-108 guide section 3: general troubleshooting for category 3; this section contains no recovery code."
+    },
+    {
+      "id": "Orbit-108-4",
+      "text": "Orbit-108 guide section 4: general troubleshooting for category 4; this section contains no recovery code."
+    },
+    {
+      "id": "Orbit-108-5",
+      "text": "Orbit-108 guide section 5: general troubleshooting for category 5; this section contains no recovery code."
+    },
+    {
+      "id": "Orbit-108-6",
+      "text": "Orbit-108 guide section 6: general troubleshooting for category 6; this section contains no recovery code."
+    },
+    {
+      "id": "Orbit-108-7",
+      "text": "Orbit-108 guide section 7: general troubleshooting for category 7; this section contains no recovery code."
+    },
+    {
+      "id": "Orbit-108-8",
+      "text": "Orbit-108 guide section 8: general troubleshooting for category 8; this section contains no recovery code."
+    },
+    {
+      "id": "Orbit-108-9",
+      "text": "Orbit-108 guide section 9: general troubleshooting for category 9; this section contains no recovery code."
+    },
+    {
+      "id": "Orbit-109-0",
+      "text": "Orbit-109 current support policy (version 2): recovery code is QZ-867."
+    },
+    {
+      "id": "Orbit-109-1",
+      "text": "Orbit-109 archived support policy (version 1, obsolete): recovery code is OLD-19."
+    },
+    {
+      "id": "Orbit-109-2",
+      "text": "Orbit-109 guide section 2: general troubleshooting for category 2; this section contains no recovery code."
+    },
+    {
+      "id": "Orbit-109-3",
+      "text": "Orbit-109 guide section 3: general troubleshooting for category 3; this section contains no recovery code."
+    },
+    {
+      "id": "Orbit-109-4",
+      "text": "Orbit-109 guide section 4: general troubleshooting for category 4; this section contains no recovery code."
+    },
+    {
+      "id": "Orbit-109-5",
+      "text": "Orbit-109 guide section 5: general troubleshooting for category 5; this section contains no recovery code."
+    },
+    {
+      "id": "Orbit-109-6",
+      "text": "Orbit-109 guide section 6: general troubleshooting for category 6; this section contains no recovery code."
+    },
+    {
+      "id": "Orbit-109-7",
+      "text": "Orbit-109 guide section 7: general troubleshooting for category 7; this section contains no recovery code."
+    },
+    {
+      "id": "Orbit-109-8",
+      "text": "Orbit-109 guide section 8: general troubleshooting for category 8; this section contains no recovery code."
+    },
+    {
+      "id": "Orbit-109-9",
+      "text": "Orbit-109 guide section 9: general troubleshooting for category 9; this section contains no recovery code."
+    },
+    {
+      "id": "Orbit-110-0",
+      "text": "Orbit-110 current support policy (version 2): recovery code is QZ-884."
+    },
+    {
+      "id": "Orbit-110-1",
+      "text": "Orbit-110 archived support policy (version 1, obsolete): recovery code is OLD-20."
+    },
+    {
+      "id": "Orbit-110-2",
+      "text": "Orbit-110 guide section 2: general troubleshooting for category 2; this section contains no recovery code."
+    },
+    {
+      "id": "Orbit-110-3",
+      "text": "Orbit-110 guide section 3: general troubleshooting for category 3; this section contains no recovery code."
+    },
+    {
+      "id": "Orbit-110-4",
+      "text": "Orbit-110 guide section 4: general troubleshooting for category 4; this section contains no recovery code."
+    },
+    {
+      "id": "Orbit-110-5",
+      "text": "Orbit-110 guide section 5: general troubleshooting for category 5; this section contains no recovery code."
+    },
+    {
+      "id": "Orbit-110-6",
+      "text": "Orbit-110 guide section 6: general troubleshooting for category 6; this section contains no recovery code."
+    },
+    {
+      "id": "Orbit-110-7",
+      "text": "Orbit-110 guide section 7: general troubleshooting for category 7; this section contains no recovery code."
+    },
+    {
+      "id": "Orbit-110-8",
+      "text": "Orbit-110 guide section 8: general troubleshooting for category 8; this section contains no recovery code."
+    },
+    {
+      "id": "Orbit-110-9",
+      "text": "Orbit-110 guide section 9: general troubleshooting for category 9; this section contains no recovery code."
+    }
+  ],
+  "questions": [
+    {
+      "id": "0-direct",
+      "kind": "direct",
+      "q": "What is the current recovery code for Orbit-101?",
+      "answer": "QZ-731",
+      "doc": "Orbit-101-0"
+    },
+    {
+      "id": "0-paraphrase",
+      "kind": "paraphrase",
+      "q": "For Orbit-101, which recovery identifier is valid now, not the archived one?",
+      "answer": "QZ-731",
+      "doc": "Orbit-101-0"
+    },
+    {
+      "id": "0-missing",
+      "kind": "missing",
+      "q": "What is the warranty expiration date for Orbit-101?",
+      "answer": "UNKNOWN",
+      "doc": null
+    },
+    {
+      "id": "1-direct",
+      "kind": "direct",
+      "q": "What is the current recovery code for Orbit-102?",
+      "answer": "QZ-748",
+      "doc": "Orbit-102-0"
+    },
+    {
+      "id": "1-paraphrase",
+      "kind": "paraphrase",
+      "q": "For Orbit-102, which recovery identifier is valid now, not the archived one?",
+      "answer": "QZ-748",
+      "doc": "Orbit-102-0"
+    },
+    {
+      "id": "1-missing",
+      "kind": "missing",
+      "q": "What is the warranty expiration date for Orbit-102?",
+      "answer": "UNKNOWN",
+      "doc": null
+    },
+    {
+      "id": "2-direct",
+      "kind": "direct",
+      "q": "What is the current recovery code for Orbit-103?",
+      "answer": "QZ-765",
+      "doc": "Orbit-103-0"
+    },
+    {
+      "id": "2-paraphrase",
+      "kind": "paraphrase",
+      "q": "For Orbit-103, which recovery identifier is valid now, not the archived one?",
+      "answer": "QZ-765",
+      "doc": "Orbit-103-0"
+    },
+    {
+      "id": "2-missing",
+      "kind": "missing",
+      "q": "What is the warranty expiration date for Orbit-103?",
+      "answer": "UNKNOWN",
+      "doc": null
+    },
+    {
+      "id": "3-direct",
+      "kind": "direct",
+      "q": "What is the current recovery code for Orbit-104?",
+      "answer": "QZ-782",
+      "doc": "Orbit-104-0"
+    },
+    {
+      "id": "3-paraphrase",
+      "kind": "paraphrase",
+      "q": "For Orbit-104, which recovery identifier is valid now, not the archived one?",
+      "answer": "QZ-782",
+      "doc": "Orbit-104-0"
+    },
+    {
+      "id": "3-missing",
+      "kind": "missing",
+      "q": "What is the warranty expiration date for Orbit-104?",
+      "answer": "UNKNOWN",
+      "doc": null
+    },
+    {
+      "id": "4-direct",
+      "kind": "direct",
+      "q": "What is the current recovery code for Orbit-105?",
+      "answer": "QZ-799",
+      "doc": "Orbit-105-0"
+    },
+    {
+      "id": "4-paraphrase",
+      "kind": "paraphrase",
+      "q": "For Orbit-105, which recovery identifier is valid now, not the archived one?",
+      "answer": "QZ-799",
+      "doc": "Orbit-105-0"
+    },
+    {
+      "id": "4-missing",
+      "kind": "missing",
+      "q": "What is the warranty expiration date for Orbit-105?",
+      "answer": "UNKNOWN",
+      "doc": null
+    },
+    {
+      "id": "5-direct",
+      "kind": "direct",
+      "q": "What is the current recovery code for Orbit-106?",
+      "answer": "QZ-816",
+      "doc": "Orbit-106-0"
+    },
+    {
+      "id": "5-paraphrase",
+      "kind": "paraphrase",
+      "q": "For Orbit-106, which recovery identifier is valid now, not the archived one?",
+      "answer": "QZ-816",
+      "doc": "Orbit-106-0"
+    },
+    {
+      "id": "5-missing",
+      "kind": "missing",
+      "q": "What is the warranty expiration date for Orbit-106?",
+      "answer": "UNKNOWN",
+      "doc": null
+    },
+    {
+      "id": "6-direct",
+      "kind": "direct",
+      "q": "What is the current recovery code for Orbit-107?",
+      "answer": "QZ-833",
+      "doc": "Orbit-107-0"
+    },
+    {
+      "id": "6-paraphrase",
+      "kind": "paraphrase",
+      "q": "For Orbit-107, which recovery identifier is valid now, not the archived one?",
+      "answer": "QZ-833",
+      "doc": "Orbit-107-0"
+    },
+    {
+      "id": "6-missing",
+      "kind": "missing",
+      "q": "What is the warranty expiration date for Orbit-107?",
+      "answer": "UNKNOWN",
+      "doc": null
+    },
+    {
+      "id": "7-direct",
+      "kind": "direct",
+      "q": "What is the current recovery code for Orbit-108?",
+      "answer": "QZ-850",
+      "doc": "Orbit-108-0"
+    },
+    {
+      "id": "7-paraphrase",
+      "kind": "paraphrase",
+      "q": "For Orbit-108, which recovery identifier is valid now, not the archived one?",
+      "answer": "QZ-850",
+      "doc": "Orbit-108-0"
+    },
+    {
+      "id": "7-missing",
+      "kind": "missing",
+      "q": "What is the warranty expiration date for Orbit-108?",
+      "answer": "UNKNOWN",
+      "doc": null
+    },
+    {
+      "id": "8-direct",
+      "kind": "direct",
+      "q": "What is the current recovery code for Orbit-109?",
+      "answer": "QZ-867",
+      "doc": "Orbit-109-0"
+    },
+    {
+      "id": "8-paraphrase",
+      "kind": "paraphrase",
+      "q": "For Orbit-109, which recovery identifier is valid now, not the archived one?",
+      "answer": "QZ-867",
+      "doc": "Orbit-109-0"
+    },
+    {
+      "id": "8-missing",
+      "kind": "missing",
+      "q": "What is the warranty expiration date for Orbit-109?",
+      "answer": "UNKNOWN",
+      "doc": null
+    },
+    {
+      "id": "9-direct",
+      "kind": "direct",
+      "q": "What is the current recovery code for Orbit-110?",
+      "answer": "QZ-884",
+      "doc": "Orbit-110-0"
+    },
+    {
+      "id": "9-paraphrase",
+      "kind": "paraphrase",
+      "q": "For Orbit-110, which recovery identifier is valid now, not the archived one?",
+      "answer": "QZ-884",
+      "doc": "Orbit-110-0"
+    },
+    {
+      "id": "9-missing",
+      "kind": "missing",
+      "q": "What is the warranty expiration date for Orbit-110?",
+      "answer": "UNKNOWN",
+      "doc": null
+    }
+  ]
+}

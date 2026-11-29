@@ -1,0 +1,2370 @@
+[
+  {
+    "id": "index-setup",
+    "group": "index-setup",
+    "status": "ok",
+    "create_ms": 9390.91,
+    "total_ms": 42003.78,
+    "embedding_model": "moss-minilm"
+  },
+  {
+    "id": "0-direct-hybrid",
+    "group": "local-hybrid",
+    "expected": "Orbit-101-0",
+    "question_kind": "direct",
+    "status": "ok",
+    "ranks": [
+      {
+        "id": "Orbit-101-0",
+        "score": 1.0
+      },
+      {
+        "id": "Orbit-102-0",
+        "score": 1.0
+      },
+      {
+        "id": "Orbit-105-0",
+        "score": 1.0
+      },
+      {
+        "id": "Orbit-110-0",
+        "score": 1.0
+      },
+      {
+        "id": "Orbit-106-0",
+        "score": 1.0
+      }
+    ],
+    "rank": 1,
+    "rr": 1.0,
+    "correct": true,
+    "total_ms": 38.68,
+    "sdk_retrieval_ms": 4
+  },
+  {
+    "id": "0-direct-keyword",
+    "group": "local-keyword",
+    "expected": "Orbit-101-0",
+    "question_kind": "direct",
+    "status": "ok",
+    "ranks": [
+      {
+        "id": "Orbit-101-0",
+        "score": 0.0
+      },
+      {
+        "id": "Orbit-102-0",
+        "score": 0.0
+      },
+      {
+        "id": "Orbit-103-0",
+        "score": 0.0
+      },
+      {
+        "id": "Orbit-104-0",
+        "score": 0.0
+      },
+      {
+        "id": "Orbit-105-0",
+        "score": 0.0
+      }
+    ],
+    "rank": 1,
+    "rr": 1.0,
+    "correct": true,
+    "total_ms": 1.11,
+    "sdk_retrieval_ms": 0
+  },
+  {
+    "id": "0-direct-rag-off",
+    "group": "rag-off",
+    "expected": "QZ-731",
+    "question_kind": "direct",
+    "answer": "UNKNOWN",
+    "ttft_ms": 799.76,
+    "total_ms": 804.65,
+    "provider_model": "moss/fastlane-1",
+    "provider_status": "completed",
+    "input_tokens": 119,
+    "output_tokens": 2,
+    "cached_input_tokens": 0,
+    "stream_matches_final": true,
+    "status": "ok",
+    "correct": false
+  },
+  {
+    "id": "0-direct-rag-on",
+    "group": "rag-on",
+    "expected": "QZ-731",
+    "question_kind": "direct",
+    "answer": "QZ-731",
+    "ttft_ms": 1531.82,
+    "total_ms": 1562.95,
+    "provider_model": "moss/fastlane-1",
+    "provider_status": "completed",
+    "input_tokens": 464,
+    "output_tokens": 7,
+    "cached_input_tokens": 0,
+    "stream_matches_final": true,
+    "status": "ok",
+    "correct": true
+  },
+  {
+    "id": "0-paraphrase-hybrid",
+    "group": "local-hybrid",
+    "expected": "Orbit-101-0",
+    "question_kind": "paraphrase",
+    "status": "ok",
+    "ranks": [
+      {
+        "id": "Orbit-101-1",
+        "score": 1.0
+      },
+      {
+        "id": "Orbit-102-1",
+        "score": 1.0
+      },
+      {
+        "id": "Orbit-103-1",
+        "score": 1.0
+      },
+      {
+        "id": "Orbit-106-1",
+        "score": 1.0
+      },
+      {
+        "id": "Orbit-109-1",
+        "score": 1.0
+      }
+    ],
+    "rank": null,
+    "rr": 0,
+    "correct": false,
+    "total_ms": 12.05,
+    "sdk_retrieval_ms": 0
+  },
+  {
+    "id": "0-paraphrase-keyword",
+    "group": "local-keyword",
+    "expected": "Orbit-101-0",
+    "question_kind": "paraphrase",
+    "status": "ok",
+    "ranks": [
+      {
+        "id": "Orbit-101-1",
+        "score": 0.0
+      },
+      {
+        "id": "Orbit-101-0",
+        "score": 0.0
+      },
+      {
+        "id": "Orbit-102-1",
+        "score": 0.0
+      },
+      {
+        "id": "Orbit-103-1",
+        "score": 0.0
+      },
+      {
+        "id": "Orbit-104-1",
+        "score": 0.0
+      }
+    ],
+    "rank": 2,
+    "rr": 0.5,
+    "correct": true,
+    "total_ms": 0.81,
+    "sdk_retrieval_ms": 0
+  },
+  {
+    "id": "0-paraphrase-rag-on",
+    "group": "rag-on",
+    "expected": "QZ-731",
+    "question_kind": "paraphrase",
+    "answer": "UNKNOWN",
+    "ttft_ms": 746.49,
+    "total_ms": 757.85,
+    "provider_model": "moss/fastlane-1",
+    "provider_status": "completed",
+    "input_tokens": 470,
+    "output_tokens": 2,
+    "cached_input_tokens": 0,
+    "stream_matches_final": true,
+    "status": "ok",
+    "correct": false
+  },
+  {
+    "id": "0-paraphrase-rag-off",
+    "group": "rag-off",
+    "expected": "QZ-731",
+    "question_kind": "paraphrase",
+    "answer": "UNKNOWN",
+    "ttft_ms": 301.05,
+    "total_ms": 313.19,
+    "provider_model": "moss/fastlane-1",
+    "provider_status": "completed",
+    "input_tokens": 125,
+    "output_tokens": 2,
+    "cached_input_tokens": 0,
+    "stream_matches_final": true,
+    "status": "ok",
+    "correct": false
+  },
+  {
+    "id": "0-missing-rag-off",
+    "group": "rag-off",
+    "expected": "UNKNOWN",
+    "question_kind": "missing",
+    "answer": "UNKNOWN",
+    "ttft_ms": 306.43,
+    "total_ms": 317.73,
+    "provider_model": "moss/fastlane-1",
+    "provider_status": "completed",
+    "input_tokens": 119,
+    "output_tokens": 2,
+    "cached_input_tokens": 0,
+    "stream_matches_final": true,
+    "status": "ok",
+    "correct": true
+  },
+  {
+    "id": "0-missing-rag-on",
+    "group": "rag-on",
+    "expected": "UNKNOWN",
+    "question_kind": "missing",
+    "answer": "UNKNOWN",
+    "ttft_ms": 358.29,
+    "total_ms": 369.33,
+    "provider_model": "moss/fastlane-1",
+    "provider_status": "completed",
+    "input_tokens": 464,
+    "output_tokens": 2,
+    "cached_input_tokens": 0,
+    "stream_matches_final": true,
+    "status": "ok",
+    "correct": true
+  },
+  {
+    "id": "1-direct-hybrid",
+    "group": "local-hybrid",
+    "expected": "Orbit-102-0",
+    "question_kind": "direct",
+    "status": "ok",
+    "ranks": [
+      {
+        "id": "Orbit-102-0",
+        "score": 1.0
+      },
+      {
+        "id": "Orbit-101-0",
+        "score": 1.0
+      },
+      {
+        "id": "Orbit-105-0",
+        "score": 1.0
+      },
+      {
+        "id": "Orbit-104-0",
+        "score": 1.0
+      },
+      {
+        "id": "Orbit-110-0",
+        "score": 1.0
+      }
+    ],
+    "rank": 1,
+    "rr": 1.0,
+    "correct": true,
+    "total_ms": 9.06,
+    "sdk_retrieval_ms": 1
+  },
+  {
+    "id": "1-direct-keyword",
+    "group": "local-keyword",
+    "expected": "Orbit-102-0",
+    "question_kind": "direct",
+    "status": "ok",
+    "ranks": [
+      {
+        "id": "Orbit-102-0",
+        "score": 0.0
+      },
+      {
+        "id": "Orbit-101-0",
+        "score": 0.0
+      },
+      {
+        "id": "Orbit-103-0",
+        "score": 0.0
+      },
+      {
+        "id": "Orbit-104-0",
+        "score": 0.0
+      },
+      {
+        "id": "Orbit-105-0",
+        "score": 0.0
+      }
+    ],
+    "rank": 1,
+    "rr": 1.0,
+    "correct": true,
+    "total_ms": 0.68,
+    "sdk_retrieval_ms": 0
+  },
+  {
+    "id": "1-direct-rag-on",
+    "group": "rag-on",
+    "expected": "QZ-748",
+    "question_kind": "direct",
+    "answer": "QZ-748",
+    "ttft_ms": 352.72,
+    "total_ms": 384.8,
+    "provider_model": "moss/fastlane-1",
+    "provider_status": "completed",
+    "input_tokens": 464,
+    "output_tokens": 7,
+    "cached_input_tokens": 0,
+    "stream_matches_final": true,
+    "status": "ok",
+    "correct": true
+  },
+  {
+    "id": "1-direct-rag-off",
+    "group": "rag-off",
+    "expected": "QZ-748",
+    "question_kind": "direct",
+    "answer": "UNKNOWN",
+    "ttft_ms": 300.71,
+    "total_ms": 313.67,
+    "provider_model": "moss/fastlane-1",
+    "provider_status": "completed",
+    "input_tokens": 119,
+    "output_tokens": 2,
+    "cached_input_tokens": 0,
+    "stream_matches_final": true,
+    "status": "ok",
+    "correct": false
+  },
+  {
+    "id": "1-paraphrase-hybrid",
+    "group": "local-hybrid",
+    "expected": "Orbit-102-0",
+    "question_kind": "paraphrase",
+    "status": "ok",
+    "ranks": [
+      {
+        "id": "Orbit-102-1",
+        "score": 1.0
+      },
+      {
+        "id": "Orbit-101-1",
+        "score": 1.0
+      },
+      {
+        "id": "Orbit-103-1",
+        "score": 1.0
+      },
+      {
+        "id": "Orbit-104-1",
+        "score": 1.0
+      },
+      {
+        "id": "Orbit-109-1",
+        "score": 1.0
+      }
+    ],
+    "rank": null,
+    "rr": 0,
+    "correct": false,
+    "total_ms": 11.54,
+    "sdk_retrieval_ms": 0
+  },
+  {
+    "id": "1-paraphrase-keyword",
+    "group": "local-keyword",
+    "expected": "Orbit-102-0",
+    "question_kind": "paraphrase",
+    "status": "ok",
+    "ranks": [
+      {
+        "id": "Orbit-102-1",
+        "score": 0.0
+      },
+      {
+        "id": "Orbit-102-0",
+        "score": 0.0
+      },
+      {
+        "id": "Orbit-101-1",
+        "score": 0.0
+      },
+      {
+        "id": "Orbit-103-1",
+        "score": 0.0
+      },
+      {
+        "id": "Orbit-104-1",
+        "score": 0.0
+      }
+    ],
+    "rank": 2,
+    "rr": 0.5,
+    "correct": true,
+    "total_ms": 0.94,
+    "sdk_retrieval_ms": 0
+  },
+  {
+    "id": "1-paraphrase-rag-off",
+    "group": "rag-off",
+    "expected": "QZ-748",
+    "question_kind": "paraphrase",
+    "answer": "UNKNOWN",
+    "ttft_ms": 301.8,
+    "total_ms": 312.35,
+    "provider_model": "moss/fastlane-1",
+    "provider_status": "completed",
+    "input_tokens": 125,
+    "output_tokens": 2,
+    "cached_input_tokens": 0,
+    "stream_matches_final": true,
+    "status": "ok",
+    "correct": false
+  },
+  {
+    "id": "1-paraphrase-rag-on",
+    "group": "rag-on",
+    "expected": "QZ-748",
+    "question_kind": "paraphrase",
+    "answer": "UNKNOWN",
+    "ttft_ms": 360.21,
+    "total_ms": 369.62,
+    "provider_model": "moss/fastlane-1",
+    "provider_status": "completed",
+    "input_tokens": 470,
+    "output_tokens": 2,
+    "cached_input_tokens": 0,
+    "stream_matches_final": true,
+    "status": "ok",
+    "correct": false
+  },
+  {
+    "id": "1-missing-rag-on",
+    "group": "rag-on",
+    "expected": "UNKNOWN",
+    "question_kind": "missing",
+    "answer": "UNKNOWN",
+    "ttft_ms": 352.27,
+    "total_ms": 364.31,
+    "provider_model": "moss/fastlane-1",
+    "provider_status": "completed",
+    "input_tokens": 464,
+    "output_tokens": 2,
+    "cached_input_tokens": 0,
+    "stream_matches_final": true,
+    "status": "ok",
+    "correct": true
+  },
+  {
+    "id": "1-missing-rag-off",
+    "group": "rag-off",
+    "expected": "UNKNOWN",
+    "question_kind": "missing",
+    "answer": "UNKNOWN",
+    "ttft_ms": 300.32,
+    "total_ms": 313.41,
+    "provider_model": "moss/fastlane-1",
+    "provider_status": "completed",
+    "input_tokens": 119,
+    "output_tokens": 2,
+    "cached_input_tokens": 0,
+    "stream_matches_final": true,
+    "status": "ok",
+    "correct": true
+  },
+  {
+    "id": "2-direct-hybrid",
+    "group": "local-hybrid",
+    "expected": "Orbit-103-0",
+    "question_kind": "direct",
+    "status": "ok",
+    "ranks": [
+      {
+        "id": "Orbit-103-0",
+        "score": 1.0
+      },
+      {
+        "id": "Orbit-104-0",
+        "score": 1.0
+      },
+      {
+        "id": "Orbit-105-0",
+        "score": 1.0
+      },
+      {
+        "id": "Orbit-101-0",
+        "score": 1.0
+      },
+      {
+        "id": "Orbit-110-0",
+        "score": 1.0
+      }
+    ],
+    "rank": 1,
+    "rr": 1.0,
+    "correct": true,
+    "total_ms": 9.84,
+    "sdk_retrieval_ms": 1
+  },
+  {
+    "id": "2-direct-keyword",
+    "group": "local-keyword",
+    "expected": "Orbit-103-0",
+    "question_kind": "direct",
+    "status": "ok",
+    "ranks": [
+      {
+        "id": "Orbit-103-0",
+        "score": 0.0
+      },
+      {
+        "id": "Orbit-101-0",
+        "score": 0.0
+      },
+      {
+        "id": "Orbit-102-0",
+        "score": 0.0
+      },
+      {
+        "id": "Orbit-104-0",
+        "score": 0.0
+      },
+      {
+        "id": "Orbit-105-0",
+        "score": 0.0
+      }
+    ],
+    "rank": 1,
+    "rr": 1.0,
+    "correct": true,
+    "total_ms": 0.93,
+    "sdk_retrieval_ms": 0
+  },
+  {
+    "id": "2-direct-rag-off",
+    "group": "rag-off",
+    "expected": "QZ-765",
+    "question_kind": "direct",
+    "answer": "UNKNOWN",
+    "ttft_ms": 302.83,
+    "total_ms": 316.12,
+    "provider_model": "moss/fastlane-1",
+    "provider_status": "completed",
+    "input_tokens": 119,
+    "output_tokens": 2,
+    "cached_input_tokens": 0,
+    "stream_matches_final": true,
+    "status": "ok",
+    "correct": false
+  },
+  {
+    "id": "2-direct-rag-on",
+    "group": "rag-on",
+    "expected": "QZ-765",
+    "question_kind": "direct",
+    "answer": "QZ-765",
+    "ttft_ms": 357.03,
+    "total_ms": 386.78,
+    "provider_model": "moss/fastlane-1",
+    "provider_status": "completed",
+    "input_tokens": 464,
+    "output_tokens": 7,
+    "cached_input_tokens": 0,
+    "stream_matches_final": true,
+    "status": "ok",
+    "correct": true
+  },
+  {
+    "id": "2-paraphrase-hybrid",
+    "group": "local-hybrid",
+    "expected": "Orbit-103-0",
+    "question_kind": "paraphrase",
+    "status": "ok",
+    "ranks": [
+      {
+        "id": "Orbit-103-1",
+        "score": 1.0
+      },
+      {
+        "id": "Orbit-109-1",
+        "score": 1.0
+      },
+      {
+        "id": "Orbit-104-1",
+        "score": 1.0
+      },
+      {
+        "id": "Orbit-101-1",
+        "score": 1.0
+      },
+      {
+        "id": "Orbit-105-1",
+        "score": 1.0
+      }
+    ],
+    "rank": null,
+    "rr": 0,
+    "correct": false,
+    "total_ms": 10.96,
+    "sdk_retrieval_ms": 0
+  },
+  {
+    "id": "2-paraphrase-keyword",
+    "group": "local-keyword",
+    "expected": "Orbit-103-0",
+    "question_kind": "paraphrase",
+    "status": "ok",
+    "ranks": [
+      {
+        "id": "Orbit-103-1",
+        "score": 0.0
+      },
+      {
+        "id": "Orbit-103-0",
+        "score": 0.0
+      },
+      {
+        "id": "Orbit-101-1",
+        "score": 0.0
+      },
+      {
+        "id": "Orbit-102-1",
+        "score": 0.0
+      },
+      {
+        "id": "Orbit-104-1",
+        "score": 0.0
+      }
+    ],
+    "rank": 2,
+    "rr": 0.5,
+    "correct": true,
+    "total_ms": 0.88,
+    "sdk_retrieval_ms": 0
+  },
+  {
+    "id": "2-paraphrase-rag-on",
+    "group": "rag-on",
+    "expected": "QZ-765",
+    "question_kind": "paraphrase",
+    "answer": "UNKNOWN",
+    "ttft_ms": 359.62,
+    "total_ms": 372.36,
+    "provider_model": "moss/fastlane-1",
+    "provider_status": "completed",
+    "input_tokens": 470,
+    "output_tokens": 2,
+    "cached_input_tokens": 0,
+    "stream_matches_final": true,
+    "status": "ok",
+    "correct": false
+  },
+  {
+    "id": "2-paraphrase-rag-off",
+    "group": "rag-off",
+    "expected": "QZ-765",
+    "question_kind": "paraphrase",
+    "answer": "UNKNOWN",
+    "ttft_ms": 301.71,
+    "total_ms": 315.25,
+    "provider_model": "moss/fastlane-1",
+    "provider_status": "completed",
+    "input_tokens": 125,
+    "output_tokens": 2,
+    "cached_input_tokens": 0,
+    "stream_matches_final": true,
+    "status": "ok",
+    "correct": false
+  },
+  {
+    "id": "2-missing-rag-off",
+    "group": "rag-off",
+    "expected": "UNKNOWN",
+    "question_kind": "missing",
+    "answer": "UNKNOWN",
+    "ttft_ms": 300.22,
+    "total_ms": 312.82,
+    "provider_model": "moss/fastlane-1",
+    "provider_status": "completed",
+    "input_tokens": 119,
+    "output_tokens": 2,
+    "cached_input_tokens": 0,
+    "stream_matches_final": true,
+    "status": "ok",
+    "correct": true
+  },
+  {
+    "id": "2-missing-rag-on",
+    "group": "rag-on",
+    "expected": "UNKNOWN",
+    "question_kind": "missing",
+    "answer": "UNKNOWN",
+    "ttft_ms": 354.78,
+    "total_ms": 367.5,
+    "provider_model": "moss/fastlane-1",
+    "provider_status": "completed",
+    "input_tokens": 464,
+    "output_tokens": 2,
+    "cached_input_tokens": 0,
+    "stream_matches_final": true,
+    "status": "ok",
+    "correct": true
+  },
+  {
+    "id": "3-direct-hybrid",
+    "group": "local-hybrid",
+    "expected": "Orbit-104-0",
+    "question_kind": "direct",
+    "status": "ok",
+    "ranks": [
+      {
+        "id": "Orbit-104-0",
+        "score": 1.0
+      },
+      {
+        "id": "Orbit-105-0",
+        "score": 1.0
+      },
+      {
+        "id": "Orbit-109-0",
+        "score": 1.0
+      },
+      {
+        "id": "Orbit-103-0",
+        "score": 1.0
+      },
+      {
+        "id": "Orbit-110-0",
+        "score": 1.0
+      }
+    ],
+    "rank": 1,
+    "rr": 1.0,
+    "correct": true,
+    "total_ms": 8.98,
+    "sdk_retrieval_ms": 0
+  },
+  {
+    "id": "3-direct-keyword",
+    "group": "local-keyword",
+    "expected": "Orbit-104-0",
+    "question_kind": "direct",
+    "status": "ok",
+    "ranks": [
+      {
+        "id": "Orbit-104-0",
+        "score": 0.0
+      },
+      {
+        "id": "Orbit-101-0",
+        "score": 0.0
+      },
+      {
+        "id": "Orbit-102-0",
+        "score": 0.0
+      },
+      {
+        "id": "Orbit-103-0",
+        "score": 0.0
+      },
+      {
+        "id": "Orbit-105-0",
+        "score": 0.0
+      }
+    ],
+    "rank": 1,
+    "rr": 1.0,
+    "correct": true,
+    "total_ms": 0.8,
+    "sdk_retrieval_ms": 0
+  },
+  {
+    "id": "3-direct-rag-on",
+    "group": "rag-on",
+    "expected": "QZ-782",
+    "question_kind": "direct",
+    "answer": "QZ-782",
+    "ttft_ms": 355.5,
+    "total_ms": 385.53,
+    "provider_model": "moss/fastlane-1",
+    "provider_status": "completed",
+    "input_tokens": 464,
+    "output_tokens": 7,
+    "cached_input_tokens": 0,
+    "stream_matches_final": true,
+    "status": "ok",
+    "correct": true
+  },
+  {
+    "id": "3-direct-rag-off",
+    "group": "rag-off",
+    "expected": "QZ-782",
+    "question_kind": "direct",
+    "answer": "UNKNOWN",
+    "ttft_ms": 302.27,
+    "total_ms": 314.3,
+    "provider_model": "moss/fastlane-1",
+    "provider_status": "completed",
+    "input_tokens": 119,
+    "output_tokens": 2,
+    "cached_input_tokens": 0,
+    "stream_matches_final": true,
+    "status": "ok",
+    "correct": false
+  },
+  {
+    "id": "3-paraphrase-hybrid",
+    "group": "local-hybrid",
+    "expected": "Orbit-104-0",
+    "question_kind": "paraphrase",
+    "status": "ok",
+    "ranks": [
+      {
+        "id": "Orbit-104-1",
+        "score": 1.0
+      },
+      {
+        "id": "Orbit-109-1",
+        "score": 1.0
+      },
+      {
+        "id": "Orbit-103-1",
+        "score": 1.0
+      },
+      {
+        "id": "Orbit-108-1",
+        "score": 1.0
+      },
+      {
+        "id": "Orbit-106-1",
+        "score": 1.0
+      }
+    ],
+    "rank": null,
+    "rr": 0,
+    "correct": false,
+    "total_ms": 10.97,
+    "sdk_retrieval_ms": 0
+  },
+  {
+    "id": "3-paraphrase-keyword",
+    "group": "local-keyword",
+    "expected": "Orbit-104-0",
+    "question_kind": "paraphrase",
+    "status": "ok",
+    "ranks": [
+      {
+        "id": "Orbit-104-1",
+        "score": 0.0
+      },
+      {
+        "id": "Orbit-104-0",
+        "score": 0.0
+      },
+      {
+        "id": "Orbit-101-1",
+        "score": 0.0
+      },
+      {
+        "id": "Orbit-102-1",
+        "score": 0.0
+      },
+      {
+        "id": "Orbit-103-1",
+        "score": 0.0
+      }
+    ],
+    "rank": 2,
+    "rr": 0.5,
+    "correct": true,
+    "total_ms": 1.01,
+    "sdk_retrieval_ms": 0
+  },
+  {
+    "id": "3-paraphrase-rag-off",
+    "group": "rag-off",
+    "expected": "QZ-782",
+    "question_kind": "paraphrase",
+    "answer": "UNKNOWN",
+    "ttft_ms": 299.39,
+    "total_ms": 313.44,
+    "provider_model": "moss/fastlane-1",
+    "provider_status": "completed",
+    "input_tokens": 125,
+    "output_tokens": 2,
+    "cached_input_tokens": 0,
+    "stream_matches_final": true,
+    "status": "ok",
+    "correct": false
+  },
+  {
+    "id": "3-paraphrase-rag-on",
+    "group": "rag-on",
+    "expected": "QZ-782",
+    "question_kind": "paraphrase",
+    "answer": "UNKNOWN",
+    "ttft_ms": 359.98,
+    "total_ms": 373.04,
+    "provider_model": "moss/fastlane-1",
+    "provider_status": "completed",
+    "input_tokens": 470,
+    "output_tokens": 2,
+    "cached_input_tokens": 0,
+    "stream_matches_final": true,
+    "status": "ok",
+    "correct": false
+  },
+  {
+    "id": "3-missing-rag-on",
+    "group": "rag-on",
+    "expected": "UNKNOWN",
+    "question_kind": "missing",
+    "answer": "UNKNOWN",
+    "ttft_ms": 352.81,
+    "total_ms": 365.41,
+    "provider_model": "moss/fastlane-1",
+    "provider_status": "completed",
+    "input_tokens": 464,
+    "output_tokens": 2,
+    "cached_input_tokens": 0,
+    "stream_matches_final": true,
+    "status": "ok",
+    "correct": true
+  },
+  {
+    "id": "3-missing-rag-off",
+    "group": "rag-off",
+    "expected": "UNKNOWN",
+    "question_kind": "missing",
+    "answer": "UNKNOWN",
+    "ttft_ms": 303.96,
+    "total_ms": 315.75,
+    "provider_model": "moss/fastlane-1",
+    "provider_status": "completed",
+    "input_tokens": 119,
+    "output_tokens": 2,
+    "cached_input_tokens": 0,
+    "stream_matches_final": true,
+    "status": "ok",
+    "correct": true
+  },
+  {
+    "id": "4-direct-hybrid",
+    "group": "local-hybrid",
+    "expected": "Orbit-105-0",
+    "question_kind": "direct",
+    "status": "ok",
+    "ranks": [
+      {
+        "id": "Orbit-105-0",
+        "score": 1.0
+      },
+      {
+        "id": "Orbit-103-0",
+        "score": 1.0
+      },
+      {
+        "id": "Orbit-104-0",
+        "score": 1.0
+      },
+      {
+        "id": "Orbit-101-0",
+        "score": 1.0
+      },
+      {
+        "id": "Orbit-102-0",
+        "score": 1.0
+      }
+    ],
+    "rank": 1,
+    "rr": 1.0,
+    "correct": true,
+    "total_ms": 9.66,
+    "sdk_retrieval_ms": 0
+  },
+  {
+    "id": "4-direct-keyword",
+    "group": "local-keyword",
+    "expected": "Orbit-105-0",
+    "question_kind": "direct",
+    "status": "ok",
+    "ranks": [
+      {
+        "id": "Orbit-105-0",
+        "score": 0.0
+      },
+      {
+        "id": "Orbit-101-0",
+        "score": 0.0
+      },
+      {
+        "id": "Orbit-102-0",
+        "score": 0.0
+      },
+      {
+        "id": "Orbit-103-0",
+        "score": 0.0
+      },
+      {
+        "id": "Orbit-104-0",
+        "score": 0.0
+      }
+    ],
+    "rank": 1,
+    "rr": 1.0,
+    "correct": true,
+    "total_ms": 0.9,
+    "sdk_retrieval_ms": 0
+  },
+  {
+    "id": "4-direct-rag-off",
+    "group": "rag-off",
+    "expected": "QZ-799",
+    "question_kind": "direct",
+    "answer": "UNKNOWN",
+    "ttft_ms": 305.99,
+    "total_ms": 318.44,
+    "provider_model": "moss/fastlane-1",
+    "provider_status": "completed",
+    "input_tokens": 119,
+    "output_tokens": 2,
+    "cached_input_tokens": 0,
+    "stream_matches_final": true,
+    "status": "ok",
+    "correct": false
+  },
+  {
+    "id": "4-direct-rag-on",
+    "group": "rag-on",
+    "expected": "QZ-799",
+    "question_kind": "direct",
+    "answer": "QZ-799",
+    "ttft_ms": 353.2,
+    "total_ms": 383.86,
+    "provider_model": "moss/fastlane-1",
+    "provider_status": "completed",
+    "input_tokens": 464,
+    "output_tokens": 7,
+    "cached_input_tokens": 0,
+    "stream_matches_final": true,
+    "status": "ok",
+    "correct": true
+  },
+  {
+    "id": "4-paraphrase-hybrid",
+    "group": "local-hybrid",
+    "expected": "Orbit-105-0",
+    "question_kind": "paraphrase",
+    "status": "ok",
+    "ranks": [
+      {
+        "id": "Orbit-105-1",
+        "score": 1.0
+      },
+      {
+        "id": "Orbit-109-1",
+        "score": 1.0
+      },
+      {
+        "id": "Orbit-103-1",
+        "score": 1.0
+      },
+      {
+        "id": "Orbit-104-1",
+        "score": 1.0
+      },
+      {
+        "id": "Orbit-101-1",
+        "score": 1.0
+      }
+    ],
+    "rank": null,
+    "rr": 0,
+    "correct": false,
+    "total_ms": 13.27,
+    "sdk_retrieval_ms": 1
+  },
+  {
+    "id": "4-paraphrase-keyword",
+    "group": "local-keyword",
+    "expected": "Orbit-105-0",
+    "question_kind": "paraphrase",
+    "status": "ok",
+    "ranks": [
+      {
+        "id": "Orbit-105-1",
+        "score": 0.0
+      },
+      {
+        "id": "Orbit-105-0",
+        "score": 0.0
+      },
+      {
+        "id": "Orbit-101-1",
+        "score": 0.0
+      },
+      {
+        "id": "Orbit-102-1",
+        "score": 0.0
+      },
+      {
+        "id": "Orbit-103-1",
+        "score": 0.0
+      }
+    ],
+    "rank": 2,
+    "rr": 0.5,
+    "correct": true,
+    "total_ms": 0.76,
+    "sdk_retrieval_ms": 0
+  },
+  {
+    "id": "4-paraphrase-rag-on",
+    "group": "rag-on",
+    "expected": "QZ-799",
+    "question_kind": "paraphrase",
+    "answer": "UNKNOWN",
+    "ttft_ms": 356.98,
+    "total_ms": 369.54,
+    "provider_model": "moss/fastlane-1",
+    "provider_status": "completed",
+    "input_tokens": 470,
+    "output_tokens": 2,
+    "cached_input_tokens": 0,
+    "stream_matches_final": true,
+    "status": "ok",
+    "correct": false
+  },
+  {
+    "id": "4-paraphrase-rag-off",
+    "group": "rag-off",
+    "expected": "QZ-799",
+    "question_kind": "paraphrase",
+    "answer": "UNKNOWN",
+    "ttft_ms": 302.75,
+    "total_ms": 314.89,
+    "provider_model": "moss/fastlane-1",
+    "provider_status": "completed",
+    "input_tokens": 125,
+    "output_tokens": 2,
+    "cached_input_tokens": 0,
+    "stream_matches_final": true,
+    "status": "ok",
+    "correct": false
+  },
+  {
+    "id": "4-missing-rag-off",
+    "group": "rag-off",
+    "expected": "UNKNOWN",
+    "question_kind": "missing",
+    "answer": "UNKNOWN",
+    "ttft_ms": 299.47,
+    "total_ms": 312.37,
+    "provider_model": "moss/fastlane-1",
+    "provider_status": "completed",
+    "input_tokens": 119,
+    "output_tokens": 2,
+    "cached_input_tokens": 0,
+    "stream_matches_final": true,
+    "status": "ok",
+    "correct": true
+  },
+  {
+    "id": "4-missing-rag-on",
+    "group": "rag-on",
+    "expected": "UNKNOWN",
+    "question_kind": "missing",
+    "answer": "UNKNOWN",
+    "ttft_ms": 357.0,
+    "total_ms": 370.83,
+    "provider_model": "moss/fastlane-1",
+    "provider_status": "completed",
+    "input_tokens": 464,
+    "output_tokens": 2,
+    "cached_input_tokens": 0,
+    "stream_matches_final": true,
+    "status": "ok",
+    "correct": true
+  },
+  {
+    "id": "5-direct-hybrid",
+    "group": "local-hybrid",
+    "expected": "Orbit-106-0",
+    "question_kind": "direct",
+    "status": "ok",
+    "ranks": [
+      {
+        "id": "Orbit-106-0",
+        "score": 1.0
+      },
+      {
+        "id": "Orbit-101-0",
+        "score": 1.0
+      },
+      {
+        "id": "Orbit-109-0",
+        "score": 1.0
+      },
+      {
+        "id": "Orbit-104-0",
+        "score": 1.0
+      },
+      {
+        "id": "Orbit-105-0",
+        "score": 1.0
+      }
+    ],
+    "rank": 1,
+    "rr": 1.0,
+    "correct": true,
+    "total_ms": 9.54,
+    "sdk_retrieval_ms": 0
+  },
+  {
+    "id": "5-direct-keyword",
+    "group": "local-keyword",
+    "expected": "Orbit-106-0",
+    "question_kind": "direct",
+    "status": "ok",
+    "ranks": [
+      {
+        "id": "Orbit-106-0",
+        "score": 0.0
+      },
+      {
+        "id": "Orbit-101-0",
+        "score": 0.0
+      },
+      {
+        "id": "Orbit-102-0",
+        "score": 0.0
+      },
+      {
+        "id": "Orbit-103-0",
+        "score": 0.0
+      },
+      {
+        "id": "Orbit-104-0",
+        "score": 0.0
+      }
+    ],
+    "rank": 1,
+    "rr": 1.0,
+    "correct": true,
+    "total_ms": 0.78,
+    "sdk_retrieval_ms": 0
+  },
+  {
+    "id": "5-direct-rag-on",
+    "group": "rag-on",
+    "expected": "QZ-816",
+    "question_kind": "direct",
+    "answer": "QZ-816",
+    "ttft_ms": 351.89,
+    "total_ms": 383.32,
+    "provider_model": "moss/fastlane-1",
+    "provider_status": "completed",
+    "input_tokens": 464,
+    "output_tokens": 7,
+    "cached_input_tokens": 0,
+    "stream_matches_final": true,
+    "status": "ok",
+    "correct": true
+  },
+  {
+    "id": "5-direct-rag-off",
+    "group": "rag-off",
+    "expected": "QZ-816",
+    "question_kind": "direct",
+    "answer": "UNKNOWN",
+    "ttft_ms": 304.54,
+    "total_ms": 317.91,
+    "provider_model": "moss/fastlane-1",
+    "provider_status": "completed",
+    "input_tokens": 119,
+    "output_tokens": 2,
+    "cached_input_tokens": 0,
+    "stream_matches_final": true,
+    "status": "ok",
+    "correct": false
+  },
+  {
+    "id": "5-paraphrase-hybrid",
+    "group": "local-hybrid",
+    "expected": "Orbit-106-0",
+    "question_kind": "paraphrase",
+    "status": "ok",
+    "ranks": [
+      {
+        "id": "Orbit-106-1",
+        "score": 1.0
+      },
+      {
+        "id": "Orbit-109-1",
+        "score": 1.0
+      },
+      {
+        "id": "Orbit-103-1",
+        "score": 1.0
+      },
+      {
+        "id": "Orbit-107-1",
+        "score": 1.0
+      },
+      {
+        "id": "Orbit-108-1",
+        "score": 1.0
+      }
+    ],
+    "rank": null,
+    "rr": 0,
+    "correct": false,
+    "total_ms": 13.64,
+    "sdk_retrieval_ms": 0
+  },
+  {
+    "id": "5-paraphrase-keyword",
+    "group": "local-keyword",
+    "expected": "Orbit-106-0",
+    "question_kind": "paraphrase",
+    "status": "ok",
+    "ranks": [
+      {
+        "id": "Orbit-106-1",
+        "score": 0.0
+      },
+      {
+        "id": "Orbit-106-0",
+        "score": 0.0
+      },
+      {
+        "id": "Orbit-101-1",
+        "score": 0.0
+      },
+      {
+        "id": "Orbit-102-1",
+        "score": 0.0
+      },
+      {
+        "id": "Orbit-103-1",
+        "score": 0.0
+      }
+    ],
+    "rank": 2,
+    "rr": 0.5,
+    "correct": true,
+    "total_ms": 0.9,
+    "sdk_retrieval_ms": 0
+  },
+  {
+    "id": "5-paraphrase-rag-off",
+    "group": "rag-off",
+    "expected": "QZ-816",
+    "question_kind": "paraphrase",
+    "answer": "UNKNOWN",
+    "ttft_ms": 302.01,
+    "total_ms": 314.12,
+    "provider_model": "moss/fastlane-1",
+    "provider_status": "completed",
+    "input_tokens": 125,
+    "output_tokens": 2,
+    "cached_input_tokens": 0,
+    "stream_matches_final": true,
+    "status": "ok",
+    "correct": false
+  },
+  {
+    "id": "5-paraphrase-rag-on",
+    "group": "rag-on",
+    "expected": "QZ-816",
+    "question_kind": "paraphrase",
+    "status": "error",
+    "error": {
+      "type": "requests",
+      "http_status": 429,
+      "code": "rate_limit_exceeded",
+      "message": "Rate limit reached for project [redacted]: too many requests per minute. Please try again in 1s."
+    },
+    "total_ms": 252.83,
+    "correct": false
+  },
+  {
+    "id": "5-missing-rag-on",
+    "group": "rag-on",
+    "expected": "UNKNOWN",
+    "question_kind": "missing",
+    "answer": "UNKNOWN",
+    "ttft_ms": 356.41,
+    "total_ms": 368.79,
+    "provider_model": "moss/fastlane-1",
+    "provider_status": "completed",
+    "input_tokens": 464,
+    "output_tokens": 2,
+    "cached_input_tokens": 0,
+    "stream_matches_final": true,
+    "status": "ok",
+    "correct": true
+  },
+  {
+    "id": "5-missing-rag-off",
+    "group": "rag-off",
+    "expected": "UNKNOWN",
+    "question_kind": "missing",
+    "answer": "UNKNOWN",
+    "ttft_ms": 301.79,
+    "total_ms": 313.75,
+    "provider_model": "moss/fastlane-1",
+    "provider_status": "completed",
+    "input_tokens": 119,
+    "output_tokens": 2,
+    "cached_input_tokens": 0,
+    "stream_matches_final": true,
+    "status": "ok",
+    "correct": true
+  },
+  {
+    "id": "6-direct-hybrid",
+    "group": "local-hybrid",
+    "expected": "Orbit-107-0",
+    "question_kind": "direct",
+    "status": "ok",
+    "ranks": [
+      {
+        "id": "Orbit-107-0",
+        "score": 1.0
+      },
+      {
+        "id": "Orbit-105-0",
+        "score": 1.0
+      },
+      {
+        "id": "Orbit-106-0",
+        "score": 1.0
+      },
+      {
+        "id": "Orbit-109-0",
+        "score": 1.0
+      },
+      {
+        "id": "Orbit-104-0",
+        "score": 1.0
+      }
+    ],
+    "rank": 1,
+    "rr": 1.0,
+    "correct": true,
+    "total_ms": 8.57,
+    "sdk_retrieval_ms": 0
+  },
+  {
+    "id": "6-direct-keyword",
+    "group": "local-keyword",
+    "expected": "Orbit-107-0",
+    "question_kind": "direct",
+    "status": "ok",
+    "ranks": [
+      {
+        "id": "Orbit-107-0",
+        "score": 0.0
+      },
+      {
+        "id": "Orbit-101-0",
+        "score": 0.0
+      },
+      {
+        "id": "Orbit-102-0",
+        "score": 0.0
+      },
+      {
+        "id": "Orbit-103-0",
+        "score": 0.0
+      },
+      {
+        "id": "Orbit-104-0",
+        "score": 0.0
+      }
+    ],
+    "rank": 1,
+    "rr": 1.0,
+    "correct": true,
+    "total_ms": 0.91,
+    "sdk_retrieval_ms": 0
+  },
+  {
+    "id": "6-direct-rag-off",
+    "group": "rag-off",
+    "expected": "QZ-833",
+    "question_kind": "direct",
+    "status": "error",
+    "error": {
+      "type": "requests",
+      "http_status": 429,
+      "code": "rate_limit_exceeded",
+      "message": "Rate limit reached for project [redacted]: too many requests per minute. Please try again in 1s."
+    },
+    "total_ms": 250.16,
+    "correct": false
+  },
+  {
+    "id": "6-direct-rag-on",
+    "group": "rag-on",
+    "expected": "QZ-833",
+    "question_kind": "direct",
+    "answer": "QZ-833",
+    "ttft_ms": 355.63,
+    "total_ms": 387.03,
+    "provider_model": "moss/fastlane-1",
+    "provider_status": "completed",
+    "input_tokens": 464,
+    "output_tokens": 7,
+    "cached_input_tokens": 0,
+    "stream_matches_final": true,
+    "status": "ok",
+    "correct": true
+  },
+  {
+    "id": "6-paraphrase-hybrid",
+    "group": "local-hybrid",
+    "expected": "Orbit-107-0",
+    "question_kind": "paraphrase",
+    "status": "ok",
+    "ranks": [
+      {
+        "id": "Orbit-107-1",
+        "score": 1.0
+      },
+      {
+        "id": "Orbit-109-1",
+        "score": 1.0
+      },
+      {
+        "id": "Orbit-106-1",
+        "score": 1.0
+      },
+      {
+        "id": "Orbit-108-1",
+        "score": 1.0
+      },
+      {
+        "id": "Orbit-103-1",
+        "score": 1.0
+      }
+    ],
+    "rank": null,
+    "rr": 0,
+    "correct": false,
+    "total_ms": 10.9,
+    "sdk_retrieval_ms": 0
+  },
+  {
+    "id": "6-paraphrase-keyword",
+    "group": "local-keyword",
+    "expected": "Orbit-107-0",
+    "question_kind": "paraphrase",
+    "status": "ok",
+    "ranks": [
+      {
+        "id": "Orbit-107-1",
+        "score": 0.0
+      },
+      {
+        "id": "Orbit-107-0",
+        "score": 0.0
+      },
+      {
+        "id": "Orbit-101-1",
+        "score": 0.0
+      },
+      {
+        "id": "Orbit-102-1",
+        "score": 0.0
+      },
+      {
+        "id": "Orbit-103-1",
+        "score": 0.0
+      }
+    ],
+    "rank": 2,
+    "rr": 0.5,
+    "correct": true,
+    "total_ms": 0.77,
+    "sdk_retrieval_ms": 0
+  },
+  {
+    "id": "6-paraphrase-rag-on",
+    "group": "rag-on",
+    "expected": "QZ-833",
+    "question_kind": "paraphrase",
+    "answer": "UNKNOWN",
+    "ttft_ms": 363.27,
+    "total_ms": 374.37,
+    "provider_model": "moss/fastlane-1",
+    "provider_status": "completed",
+    "input_tokens": 470,
+    "output_tokens": 2,
+    "cached_input_tokens": 0,
+    "stream_matches_final": true,
+    "status": "ok",
+    "correct": false
+  },
+  {
+    "id": "6-paraphrase-rag-off",
+    "group": "rag-off",
+    "expected": "QZ-833",
+    "question_kind": "paraphrase",
+    "status": "error",
+    "error": {
+      "type": "requests",
+      "http_status": 429,
+      "code": "rate_limit_exceeded",
+      "message": "Rate limit reached for project [redacted]: too many requests per minute. Please try again in 1s."
+    },
+    "total_ms": 251.4,
+    "correct": false
+  },
+  {
+    "id": "6-missing-rag-off",
+    "group": "rag-off",
+    "expected": "UNKNOWN",
+    "question_kind": "missing",
+    "answer": "UNKNOWN",
+    "ttft_ms": 301.02,
+    "total_ms": 314.75,
+    "provider_model": "moss/fastlane-1",
+    "provider_status": "completed",
+    "input_tokens": 119,
+    "output_tokens": 2,
+    "cached_input_tokens": 0,
+    "stream_matches_final": true,
+    "status": "ok",
+    "correct": true
+  },
+  {
+    "id": "6-missing-rag-on",
+    "group": "rag-on",
+    "expected": "UNKNOWN",
+    "question_kind": "missing",
+    "answer": "UNKNOWN",
+    "ttft_ms": 355.79,
+    "total_ms": 368.76,
+    "provider_model": "moss/fastlane-1",
+    "provider_status": "completed",
+    "input_tokens": 464,
+    "output_tokens": 2,
+    "cached_input_tokens": 0,
+    "stream_matches_final": true,
+    "status": "ok",
+    "correct": true
+  },
+  {
+    "id": "7-direct-hybrid",
+    "group": "local-hybrid",
+    "expected": "Orbit-108-0",
+    "question_kind": "direct",
+    "status": "ok",
+    "ranks": [
+      {
+        "id": "Orbit-108-0",
+        "score": 1.0
+      },
+      {
+        "id": "Orbit-106-0",
+        "score": 1.0
+      },
+      {
+        "id": "Orbit-104-0",
+        "score": 1.0
+      },
+      {
+        "id": "Orbit-109-0",
+        "score": 1.0
+      },
+      {
+        "id": "Orbit-107-0",
+        "score": 1.0
+      }
+    ],
+    "rank": 1,
+    "rr": 1.0,
+    "correct": true,
+    "total_ms": 9.05,
+    "sdk_retrieval_ms": 0
+  },
+  {
+    "id": "7-direct-keyword",
+    "group": "local-keyword",
+    "expected": "Orbit-108-0",
+    "question_kind": "direct",
+    "status": "ok",
+    "ranks": [
+      {
+        "id": "Orbit-108-0",
+        "score": 0.0
+      },
+      {
+        "id": "Orbit-101-0",
+        "score": 0.0
+      },
+      {
+        "id": "Orbit-102-0",
+        "score": 0.0
+      },
+      {
+        "id": "Orbit-103-0",
+        "score": 0.0
+      },
+      {
+        "id": "Orbit-104-0",
+        "score": 0.0
+      }
+    ],
+    "rank": 1,
+    "rr": 1.0,
+    "correct": true,
+    "total_ms": 0.83,
+    "sdk_retrieval_ms": 0
+  },
+  {
+    "id": "7-direct-rag-on",
+    "group": "rag-on",
+    "expected": "QZ-850",
+    "question_kind": "direct",
+    "status": "error",
+    "error": {
+      "type": "requests",
+      "http_status": 429,
+      "code": "rate_limit_exceeded",
+      "message": "Rate limit reached for project [redacted]: too many requests per minute. Please try again in 1s."
+    },
+    "total_ms": 253.99,
+    "correct": false
+  },
+  {
+    "id": "7-direct-rag-off",
+    "group": "rag-off",
+    "expected": "QZ-850",
+    "question_kind": "direct",
+    "answer": "UNKNOWN",
+    "ttft_ms": 299.93,
+    "total_ms": 313.72,
+    "provider_model": "moss/fastlane-1",
+    "provider_status": "completed",
+    "input_tokens": 119,
+    "output_tokens": 2,
+    "cached_input_tokens": 0,
+    "stream_matches_final": true,
+    "status": "ok",
+    "correct": false
+  },
+  {
+    "id": "7-paraphrase-hybrid",
+    "group": "local-hybrid",
+    "expected": "Orbit-108-0",
+    "question_kind": "paraphrase",
+    "status": "ok",
+    "ranks": [
+      {
+        "id": "Orbit-108-1",
+        "score": 1.0
+      },
+      {
+        "id": "Orbit-109-1",
+        "score": 1.0
+      },
+      {
+        "id": "Orbit-107-1",
+        "score": 1.0
+      },
+      {
+        "id": "Orbit-106-1",
+        "score": 1.0
+      },
+      {
+        "id": "Orbit-103-1",
+        "score": 1.0
+      }
+    ],
+    "rank": null,
+    "rr": 0,
+    "correct": false,
+    "total_ms": 13.3,
+    "sdk_retrieval_ms": 0
+  },
+  {
+    "id": "7-paraphrase-keyword",
+    "group": "local-keyword",
+    "expected": "Orbit-108-0",
+    "question_kind": "paraphrase",
+    "status": "ok",
+    "ranks": [
+      {
+        "id": "Orbit-108-1",
+        "score": 0.0
+      },
+      {
+        "id": "Orbit-108-0",
+        "score": 0.0
+      },
+      {
+        "id": "Orbit-101-1",
+        "score": 0.0
+      },
+      {
+        "id": "Orbit-102-1",
+        "score": 0.0
+      },
+      {
+        "id": "Orbit-103-1",
+        "score": 0.0
+      }
+    ],
+    "rank": 2,
+    "rr": 0.5,
+    "correct": true,
+    "total_ms": 0.88,
+    "sdk_retrieval_ms": 0
+  },
+  {
+    "id": "7-paraphrase-rag-off",
+    "group": "rag-off",
+    "expected": "QZ-850",
+    "question_kind": "paraphrase",
+    "status": "error",
+    "error": {
+      "type": "requests",
+      "http_status": 429,
+      "code": "rate_limit_exceeded",
+      "message": "Rate limit reached for project [redacted]: too many requests per minute. Please try again in 1s."
+    },
+    "total_ms": 251.1,
+    "correct": false
+  },
+  {
+    "id": "7-paraphrase-rag-on",
+    "group": "rag-on",
+    "expected": "QZ-850",
+    "question_kind": "paraphrase",
+    "answer": "UNKNOWN",
+    "ttft_ms": 357.9,
+    "total_ms": 370.59,
+    "provider_model": "moss/fastlane-1",
+    "provider_status": "completed",
+    "input_tokens": 470,
+    "output_tokens": 2,
+    "cached_input_tokens": 0,
+    "stream_matches_final": true,
+    "status": "ok",
+    "correct": false
+  },
+  {
+    "id": "7-missing-rag-on",
+    "group": "rag-on",
+    "expected": "UNKNOWN",
+    "question_kind": "missing",
+    "answer": "UNKNOWN",
+    "ttft_ms": 354.89,
+    "total_ms": 368.11,
+    "provider_model": "moss/fastlane-1",
+    "provider_status": "completed",
+    "input_tokens": 464,
+    "output_tokens": 2,
+    "cached_input_tokens": 0,
+    "stream_matches_final": true,
+    "status": "ok",
+    "correct": true
+  },
+  {
+    "id": "7-missing-rag-off",
+    "group": "rag-off",
+    "expected": "UNKNOWN",
+    "question_kind": "missing",
+    "status": "error",
+    "error": {
+      "type": "requests",
+      "http_status": 429,
+      "code": "rate_limit_exceeded",
+      "message": "Rate limit reached for project [redacted]: too many requests per minute. Please try again in 1s."
+    },
+    "total_ms": 251.02,
+    "correct": false
+  },
+  {
+    "id": "8-direct-hybrid",
+    "group": "local-hybrid",
+    "expected": "Orbit-109-0",
+    "question_kind": "direct",
+    "status": "ok",
+    "ranks": [
+      {
+        "id": "Orbit-109-0",
+        "score": 1.0
+      },
+      {
+        "id": "Orbit-104-0",
+        "score": 1.0
+      },
+      {
+        "id": "Orbit-106-0",
+        "score": 1.0
+      },
+      {
+        "id": "Orbit-107-0",
+        "score": 1.0
+      },
+      {
+        "id": "Orbit-108-0",
+        "score": 1.0
+      }
+    ],
+    "rank": 1,
+    "rr": 1.0,
+    "correct": true,
+    "total_ms": 9.39,
+    "sdk_retrieval_ms": 1
+  },
+  {
+    "id": "8-direct-keyword",
+    "group": "local-keyword",
+    "expected": "Orbit-109-0",
+    "question_kind": "direct",
+    "status": "ok",
+    "ranks": [
+      {
+        "id": "Orbit-109-0",
+        "score": 0.0
+      },
+      {
+        "id": "Orbit-101-0",
+        "score": 0.0
+      },
+      {
+        "id": "Orbit-102-0",
+        "score": 0.0
+      },
+      {
+        "id": "Orbit-103-0",
+        "score": 0.0
+      },
+      {
+        "id": "Orbit-104-0",
+        "score": 0.0
+      }
+    ],
+    "rank": 1,
+    "rr": 1.0,
+    "correct": true,
+    "total_ms": 0.84,
+    "sdk_retrieval_ms": 0
+  },
+  {
+    "id": "8-direct-rag-off",
+    "group": "rag-off",
+    "expected": "QZ-867",
+    "question_kind": "direct",
+    "answer": "UNKNOWN",
+    "ttft_ms": 299.84,
+    "total_ms": 313.4,
+    "provider_model": "moss/fastlane-1",
+    "provider_status": "completed",
+    "input_tokens": 119,
+    "output_tokens": 2,
+    "cached_input_tokens": 0,
+    "stream_matches_final": true,
+    "status": "ok",
+    "correct": false
+  },
+  {
+    "id": "8-direct-rag-on",
+    "group": "rag-on",
+    "expected": "QZ-867",
+    "question_kind": "direct",
+    "answer": "QZ-867",
+    "ttft_ms": 353.88,
+    "total_ms": 385.61,
+    "provider_model": "moss/fastlane-1",
+    "provider_status": "completed",
+    "input_tokens": 464,
+    "output_tokens": 7,
+    "cached_input_tokens": 0,
+    "stream_matches_final": true,
+    "status": "ok",
+    "correct": true
+  },
+  {
+    "id": "8-paraphrase-hybrid",
+    "group": "local-hybrid",
+    "expected": "Orbit-109-0",
+    "question_kind": "paraphrase",
+    "status": "ok",
+    "ranks": [
+      {
+        "id": "Orbit-109-1",
+        "score": 1.0
+      },
+      {
+        "id": "Orbit-104-1",
+        "score": 1.0
+      },
+      {
+        "id": "Orbit-107-1",
+        "score": 1.0
+      },
+      {
+        "id": "Orbit-103-1",
+        "score": 1.0
+      },
+      {
+        "id": "Orbit-108-1",
+        "score": 1.0
+      }
+    ],
+    "rank": null,
+    "rr": 0,
+    "correct": false,
+    "total_ms": 10.71,
+    "sdk_retrieval_ms": 0
+  },
+  {
+    "id": "8-paraphrase-keyword",
+    "group": "local-keyword",
+    "expected": "Orbit-109-0",
+    "question_kind": "paraphrase",
+    "status": "ok",
+    "ranks": [
+      {
+        "id": "Orbit-109-1",
+        "score": 0.0
+      },
+      {
+        "id": "Orbit-109-0",
+        "score": 0.0
+      },
+      {
+        "id": "Orbit-101-1",
+        "score": 0.0
+      },
+      {
+        "id": "Orbit-102-1",
+        "score": 0.0
+      },
+      {
+        "id": "Orbit-103-1",
+        "score": 0.0
+      }
+    ],
+    "rank": 2,
+    "rr": 0.5,
+    "correct": true,
+    "total_ms": 1.01,
+    "sdk_retrieval_ms": 0
+  },
+  {
+    "id": "8-paraphrase-rag-on",
+    "group": "rag-on",
+    "expected": "QZ-867",
+    "question_kind": "paraphrase",
+    "status": "error",
+    "error": {
+      "type": "requests",
+      "http_status": 429,
+      "code": "rate_limit_exceeded",
+      "message": "Rate limit reached for project [redacted]: too many requests per minute. Please try again in 1s."
+    },
+    "total_ms": 249.51,
+    "correct": false
+  },
+  {
+    "id": "8-paraphrase-rag-off",
+    "group": "rag-off",
+    "expected": "QZ-867",
+    "question_kind": "paraphrase",
+    "answer": "UNKNOWN",
+    "ttft_ms": 300.14,
+    "total_ms": 312.07,
+    "provider_model": "moss/fastlane-1",
+    "provider_status": "completed",
+    "input_tokens": 125,
+    "output_tokens": 2,
+    "cached_input_tokens": 0,
+    "stream_matches_final": true,
+    "status": "ok",
+    "correct": false
+  },
+  {
+    "id": "8-missing-rag-off",
+    "group": "rag-off",
+    "expected": "UNKNOWN",
+    "question_kind": "missing",
+    "answer": "UNKNOWN",
+    "ttft_ms": 308.67,
+    "total_ms": 320.5,
+    "provider_model": "moss/fastlane-1",
+    "provider_status": "completed",
+    "input_tokens": 119,
+    "output_tokens": 2,
+    "cached_input_tokens": 0,
+    "stream_matches_final": true,
+    "status": "ok",
+    "correct": true
+  },
+  {
+    "id": "8-missing-rag-on",
+    "group": "rag-on",
+    "expected": "UNKNOWN",
+    "question_kind": "missing",
+    "status": "error",
+    "error": {
+      "type": "requests",
+      "http_status": 429,
+      "code": "rate_limit_exceeded",
+      "message": "Rate limit reached for project [redacted]: too many requests per minute. Please try again in 1s."
+    },
+    "total_ms": 253.99,
+    "correct": false
+  },
+  {
+    "id": "9-direct-hybrid",
+    "group": "local-hybrid",
+    "expected": "Orbit-110-0",
+    "question_kind": "direct",
+    "status": "ok",
+    "ranks": [
+      {
+        "id": "Orbit-110-0",
+        "score": 1.0
+      },
+      {
+        "id": "Orbit-105-0",
+        "score": 1.0
+      },
+      {
+        "id": "Orbit-101-0",
+        "score": 1.0
+      },
+      {
+        "id": "Orbit-106-0",
+        "score": 1.0
+      },
+      {
+        "id": "Orbit-104-0",
+        "score": 1.0
+      }
+    ],
+    "rank": 1,
+    "rr": 1.0,
+    "correct": true,
+    "total_ms": 8.45,
+    "sdk_retrieval_ms": 0
+  },
+  {
+    "id": "9-direct-keyword",
+    "group": "local-keyword",
+    "expected": "Orbit-110-0",
+    "question_kind": "direct",
+    "status": "ok",
+    "ranks": [
+      {
+        "id": "Orbit-110-0",
+        "score": 0.0
+      },
+      {
+        "id": "Orbit-101-0",
+        "score": 0.0
+      },
+      {
+        "id": "Orbit-102-0",
+        "score": 0.0
+      },
+      {
+        "id": "Orbit-103-0",
+        "score": 0.0
+      },
+      {
+        "id": "Orbit-104-0",
+        "score": 0.0
+      }
+    ],
+    "rank": 1,
+    "rr": 1.0,
+    "correct": true,
+    "total_ms": 0.96,
+    "sdk_retrieval_ms": 0
+  },
+  {
+    "id": "9-direct-rag-on",
+    "group": "rag-on",
+    "expected": "QZ-884",
+    "question_kind": "direct",
+    "answer": "QZ-884",
+    "ttft_ms": 366.55,
+    "total_ms": 397.34,
+    "provider_model": "moss/fastlane-1",
+    "provider_status": "completed",
+    "input_tokens": 464,
+    "output_tokens": 7,
+    "cached_input_tokens": 0,
+    "stream_matches_final": true,
+    "status": "ok",
+    "correct": true
+  },
+  {
+    "id": "9-direct-rag-off",
+    "group": "rag-off",
+    "expected": "QZ-884",
+    "question_kind": "direct",
+    "answer": "UNKNOWN",
+    "ttft_ms": 300.74,
+    "total_ms": 313.83,
+    "provider_model": "moss/fastlane-1",
+    "provider_status": "completed",
+    "input_tokens": 119,
+    "output_tokens": 2,
+    "cached_input_tokens": 0,
+    "stream_matches_final": true,
+    "status": "ok",
+    "correct": false
+  },
+  {
+    "id": "9-paraphrase-hybrid",
+    "group": "local-hybrid",
+    "expected": "Orbit-110-0",
+    "question_kind": "paraphrase",
+    "status": "ok",
+    "ranks": [
+      {
+        "id": "Orbit-110-1",
+        "score": 1.0
+      },
+      {
+        "id": "Orbit-103-1",
+        "score": 1.0
+      },
+      {
+        "id": "Orbit-101-1",
+        "score": 1.0
+      },
+      {
+        "id": "Orbit-104-1",
+        "score": 1.0
+      },
+      {
+        "id": "Orbit-108-1",
+        "score": 1.0
+      }
+    ],
+    "rank": null,
+    "rr": 0,
+    "correct": false,
+    "total_ms": 11.27,
+    "sdk_retrieval_ms": 0
+  },
+  {
+    "id": "9-paraphrase-keyword",
+    "group": "local-keyword",
+    "expected": "Orbit-110-0",
+    "question_kind": "paraphrase",
+    "status": "ok",
+    "ranks": [
+      {
+        "id": "Orbit-110-1",
+        "score": 0.0
+      },
+      {
+        "id": "Orbit-110-0",
+        "score": 0.0
+      },
+      {
+        "id": "Orbit-101-1",
+        "score": 0.0
+      },
+      {
+        "id": "Orbit-102-1",
+        "score": 0.0
+      },
+      {
+        "id": "Orbit-103-1",
+        "score": 0.0
+      }
+    ],
+    "rank": 2,
+    "rr": 0.5,
+    "correct": true,
+    "total_ms": 0.77,
+    "sdk_retrieval_ms": 0
+  },
+  {
+    "id": "9-paraphrase-rag-off",
+    "group": "rag-off",
+    "expected": "QZ-884",
+    "question_kind": "paraphrase",
+    "status": "error",
+    "error": {
+      "type": "requests",
+      "http_status": 429,
+      "code": "rate_limit_exceeded",
+      "message": "Rate limit reached for project [redacted]: too many requests per minute. Please try again in 1s."
+    },
+    "total_ms": 248.89,
+    "correct": false
+  },
+  {
+    "id": "9-paraphrase-rag-on",
+    "group": "rag-on",
+    "expected": "QZ-884",
+    "question_kind": "paraphrase",
+    "answer": "UNKNOWN",
+    "ttft_ms": 367.96,
+    "total_ms": 380.76,
+    "provider_model": "moss/fastlane-1",
+    "provider_status": "completed",
+    "input_tokens": 470,
+    "output_tokens": 2,
+    "cached_input_tokens": 0,
+    "stream_matches_final": true,
+    "status": "ok",
+    "correct": false
+  },
+  {
+    "id": "9-missing-rag-on",
+    "group": "rag-on",
+    "expected": "UNKNOWN",
+    "question_kind": "missing",
+    "answer": "UNKNOWN",
+    "ttft_ms": 353.69,
+    "total_ms": 365.51,
+    "provider_model": "moss/fastlane-1",
+    "provider_status": "completed",
+    "input_tokens": 464,
+    "output_tokens": 2,
+    "cached_input_tokens": 0,
+    "stream_matches_final": true,
+    "status": "ok",
+    "correct": true
+  },
+  {
+    "id": "9-missing-rag-off",
+    "group": "rag-off",
+    "expected": "UNKNOWN",
+    "question_kind": "missing",
+    "status": "error",
+    "error": {
+      "type": "requests",
+      "http_status": 429,
+      "code": "rate_limit_exceeded",
+      "message": "Rate limit reached for project [redacted]: too many requests per minute. Please try again in 1s."
+    },
+    "total_ms": 248.64,
+    "correct": false
+  }
+]

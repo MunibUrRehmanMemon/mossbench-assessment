@@ -1,0 +1,36 @@
+{
+  "source": "Moss SDK tasks.trace()",
+  "kind": "projected timeline",
+  "reported_step_count": 3,
+  "screenshot_count": 1,
+  "timeline": [
+    {
+      "step": 1,
+      "seconds_since_first_recorded_event": 0.0,
+      "kind": "text",
+      "tool": null,
+      "site": null
+    },
+    {
+      "step": 2,
+      "seconds_since_first_recorded_event": 0.253,
+      "kind": "tool",
+      "tool": "skill",
+      "site": null
+    },
+    {
+      "step": 3,
+      "seconds_since_first_recorded_event": 8.173,
+      "kind": "tool",
+      "tool": "browser_execute",
+      "site": "books.toscrape.com"
+    },
+    {
+      "step": 4,
+      "seconds_since_first_recorded_event": 10.495,
+      "kind": "text",
+      "tool": null,
+      "site": null
+    }
+  ]
+}

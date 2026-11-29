@@ -1,0 +1,36 @@
+{
+  "source": "Moss SDK tasks.trace()",
+  "kind": "projected timeline",
+  "reported_step_count": 4,
+  "screenshot_count": 2,
+  "timeline": [
+    {
+      "step": 2,
+      "seconds_since_first_recorded_event": 0.0,
+      "kind": "tool",
+      "tool": "skill",
+      "site": null
+    },
+    {
+      "step": 3,
+      "seconds_since_first_recorded_event": 6.162,
+      "kind": "tool",
+      "tool": "browser_execute",
+      "site": "example.com"
+    },
+    {
+      "step": 4,
+      "seconds_since_first_recorded_event": 8.693,
+      "kind": "tool",
+      "tool": "browser_execute",
+      "site": "example.com"
+    },
+    {
+      "step": 6,
+      "seconds_since_first_recorded_event": 12.248,
+      "kind": "text",
+      "tool": null,
+      "site": null
+    }
+  ]
+}

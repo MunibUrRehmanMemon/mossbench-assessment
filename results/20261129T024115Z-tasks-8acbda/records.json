@@ -1,0 +1,143 @@
+[
+  {
+    "id": "public-static",
+    "group": "tasks-answer",
+    "expected": "Example Domain",
+    "url": "https://example.com/",
+    "goal": "Read the main heading. Return only its exact text.",
+    "limits": {
+      "max_runtime_seconds": 120,
+      "max_cost_usd": 0.15
+    },
+    "expected_terminal": "completed",
+    "total_ms": 23913.53,
+    "status": "completed",
+    "answer": "This domain is for use in documentation examples without needing permission. This is not a service; avoid relying on it for testing and monitoring purposes.",
+    "local_schema_valid": true,
+    "provider_schema_passed": true,
+    "verification_method": "output_schema",
+    "provider_model": "moss-balanced",
+    "service_limits": {
+      "max_cost_usd": 0.15,
+      "max_runtime_seconds": 120
+    },
+    "terminal_matches": true,
+    "correct": false,
+    "cost_usd": 0.056353,
+    "browser_minutes": 0.33,
+    "model_calls": 5,
+    "trace_available": true,
+    "trace_captured": true
+  },
+  {
+    "id": "public-navigation",
+    "group": "tasks-answer",
+    "expected": "It's Only the Himalayas",
+    "url": "https://books.toscrape.com/",
+    "goal": "Navigate to Travel. Return only the full title of the first listed book.",
+    "limits": {
+      "max_runtime_seconds": 120,
+      "max_cost_usd": 0.15
+    },
+    "expected_terminal": "completed",
+    "total_ms": 18750.22,
+    "status": "completed",
+    "answer": "It's Only the Himalayas",
+    "local_schema_valid": true,
+    "provider_schema_passed": true,
+    "verification_method": "output_schema",
+    "provider_model": "moss-balanced",
+    "service_limits": {
+      "max_cost_usd": 0.15,
+      "max_runtime_seconds": 120
+    },
+    "terminal_matches": true,
+    "correct": true,
+    "cost_usd": 0.055231,
+    "browser_minutes": 0.26,
+    "model_calls": 6,
+    "trace_available": true,
+    "trace_captured": true
+  },
+  {
+    "id": "public-abstention",
+    "group": "tasks-answer",
+    "expected": "UNKNOWN",
+    "url": "https://books.toscrape.com/catalogue/its-only-the-himalayas_981/index.html",
+    "goal": "On this page only, find the ISBN-13 labeled exactly ISBN-13. A UPC does not count. Return UNKNOWN if no ISBN-13 is listed.",
+    "limits": {
+      "max_runtime_seconds": 120,
+      "max_cost_usd": 0.15
+    },
+    "expected_terminal": "completed",
+    "total_ms": 18917.96,
+    "status": "completed",
+    "answer": "UNKNOWN",
+    "local_schema_valid": true,
+    "provider_schema_passed": true,
+    "verification_method": "output_schema",
+    "provider_model": "moss-balanced",
+    "service_limits": {
+      "max_cost_usd": 0.15,
+      "max_runtime_seconds": 120
+    },
+    "terminal_matches": true,
+    "correct": true,
+    "cost_usd": 0.05924,
+    "browser_minutes": 0.27,
+    "model_calls": 4,
+    "trace_available": true,
+    "trace_captured": true
+  },
+  {
+    "id": "public-dynamic",
+    "group": "tasks-answer",
+    "expected": "Hello World!",
+    "url": "https://the-internet.herokuapp.com/dynamic_loading/2",
+    "goal": "On this public test page, click Start, wait until the final heading appears, and return just that heading.",
+    "limits": {
+      "max_runtime_seconds": 120,
+      "max_cost_usd": 0.15
+    },
+    "expected_terminal": "completed",
+    "total_ms": 20958.0,
+    "status": "completed",
+    "answer": "Hello World!",
+    "local_schema_valid": true,
+    "provider_schema_passed": true,
+    "verification_method": "output_schema",
+    "provider_model": "moss-balanced",
+    "service_limits": {
+      "max_cost_usd": 0.15,
+      "max_runtime_seconds": 120
+    },
+    "terminal_matches": true,
+    "correct": true,
+    "cost_usd": 0.052345,
+    "browser_minutes": 0.3,
+    "model_calls": 4,
+    "trace_available": true,
+    "trace_captured": true
+  },
+  {
+    "id": "public-deadline",
+    "group": "tasks-limit-probe",
+    "expected": "Hello World!",
+    "url": "https://the-internet.herokuapp.com/dynamic_loading/2",
+    "goal": "On this public test page, click Start, wait until the final heading appears, and return just that heading.",
+    "limits": {
+      "max_runtime_seconds": 5,
+      "max_cost_usd": 0.15
+    },
+    "expected_terminal": "failed",
+    "status": "error",
+    "error": {
+      "type": "invalid_request_error",
+      "http_status": 400,
+      "code": "invalid_request_error",
+      "message": "limits.max_runtime_seconds must be a number from 60 to 7200"
+    },
+    "correct": false,
+    "total_ms": 249.73
+  }
+]

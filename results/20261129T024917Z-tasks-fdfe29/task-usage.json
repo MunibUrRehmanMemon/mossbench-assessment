@@ -1,0 +1,38 @@
+[
+  {
+    "case": "public-budget",
+    "cost_usd": 0.024504,
+    "browser_seconds": 6,
+    "model_calls": 2,
+    "cost": {
+      "model_usd": 0.024504,
+      "browser_usd": 0.0003333333333333333,
+      "traffic_usd": null,
+      "total_usd": 0.024837
+    }
+  },
+  {
+    "case": "public-cancel",
+    "cost_usd": 0.0,
+    "browser_seconds": 3,
+    "model_calls": 0,
+    "cost": {
+      "model_usd": 0.0,
+      "browser_usd": 0.0003333333333333333,
+      "traffic_usd": null,
+      "total_usd": 0.000333
+    }
+  },
+  {
+    "case": "public-static-missing",
+    "cost_usd": 0.053087,
+    "browser_seconds": 14,
+    "model_calls": 4,
+    "cost": {
+      "model_usd": 0.053087,
+      "browser_usd": 0.0003333333333333333,
+      "traffic_usd": null,
+      "total_usd": 0.05342
+    }
+  }
+]

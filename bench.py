@@ -3,6 +3,7 @@
 import argparse
 import asyncio
 import csv
+import hashlib
 import json
 import os
 import platform
@@ -76,6 +77,7 @@ def error_info(error):
         "http_status": getattr(error, "status", None),
         "code": getattr(error, "code", None),
         "message": redact(str(error)),
+        "retry_after_s": getattr(error, "retry_after", None),
     }
 
 
@@ -103,6 +105,9 @@ class Run:
         save(self.out / "config.json", {"run_id": self.id, **config})
 
     def record(self, row):
+        request_id = row.pop("request_id", None)
+        if request_id:
+            save(self.private / f"{row['id']}-request.json", {"request_id": request_id})
         self.rows.append(row)
         save(self.out / "records.json", self.rows)
         print(row["id"], row["status"], row.get("correct", ""), flush=True)
@@ -177,6 +182,7 @@ async def generate(client, prompt, *, model=MODEL, **options):
         "output_tokens": usage.output_tokens if usage else None,
         "cached_input_tokens": details.cached_tokens if details else None,
         "stream_matches_final": "".join(parts) == final.output_text,
+        "request_id": final.request_id,
         "status": "ok" if final.status == "completed" else "incomplete",
     }
 
@@ -186,7 +192,8 @@ async def score_generation(client, row, prompt, **options):
     try:
         row.update(await generate(client, prompt, **options))
     except Exception as error:
-        row.update(status="error", error=error_info(error), total_ms=elapsed(started))
+        row.update(status="error", error=error_info(error), total_ms=elapsed(started),
+                   request_id=getattr(error, "request_id", None))
     row["correct"] = row["status"] == "ok" and correct(row.get("answer"), row["expected"])
     return row
 
@@ -216,9 +223,10 @@ async def inference_suite(client, run, args):
                 input="Return ORBIT.", cache=False, retrieve=False, timeout=20, max_retries=0,
                 **({"model": MODEL, "max_output_tokens": 64} | {field: value}),
             )
-            row.update(status="accepted", provider_status=final.status, answer=safe_output(final.output_text), provider_model=safe_output(final.model))
+            row.update(status="accepted", provider_status=final.status, answer=safe_output(final.output_text),
+                       provider_model=safe_output(final.model), request_id=final.request_id)
         except Exception as error:
-            row.update(status="rejected", error=error_info(error))
+            row.update(status="rejected", error=error_info(error), request_id=getattr(error, "request_id", None))
         run.record(row)
 
 
@@ -232,6 +240,20 @@ async def rag_suite(client, run, args, pid, key):
     index = args.index_name or f"mossbench-{uuid.uuid4().hex[:8]}"
     save(run.private / "index.json", {"name": index})
     scope = MossClient(pid, key, cache_path=str(run.private / "sdk-cache"))
+    next_start = 0
+
+    async def paced(row, prompt, **options):
+        nonlocal next_start
+        now = time.monotonic()
+        if next_start > now:
+            await asyncio.sleep(next_start - now)
+        next_start = time.monotonic() + args.rag_interval
+        outcome = await score_generation(client, row, prompt, **options)
+        error = outcome.get("error", {})
+        if error.get("http_status") == 429:
+            next_start = max(next_start, time.monotonic() + (error.get("retry_after_s") or 3))
+        run.record(outcome)
+
     async with scope as local:
         try:
             started = time.perf_counter()
@@ -246,12 +268,15 @@ async def rag_suite(client, run, args, pid, key):
             run.record({"id": "index-setup", "group": "index-setup", "status": "error", "stage": stage, "error": error_info(error)})
             return
         for i, q in enumerate(questions):
+            keyword_docs = []
             if q["doc"]:
                 for label, alpha in (("hybrid", 0.8), ("keyword", 0.0)):
                     row = {"id": f"{q['id']}-{label}", "group": f"local-{label}", "expected": q["doc"], "question_kind": q["kind"]}
                     try:
                         started = time.perf_counter()
                         result = await local.query(index, q["q"], QueryOptions(top_k=5, alpha=alpha))
+                        if label == "keyword":
+                            keyword_docs = result.docs
                         hits = [{"id": h.id, "score": h.score} for h in result.docs]
                         ids = [hit["id"] for hit in hits]
                         rank = ids.index(q["doc"]) + 1 if q["doc"] in ids else None
@@ -265,7 +290,13 @@ async def rag_suite(client, run, args, pid, key):
             for enabled in ((False, True) if i % 2 == 0 else (True, False)):
                 label = "on" if enabled else "off"
                 row = {"id": f"{q['id']}-rag-{label}", "group": f"rag-{label}", "expected": q["answer"], "question_kind": q["kind"]}
-                run.record(await score_generation(client, row, prompt, cache=False, indexes=[index] if enabled else [], retrieve=enabled))
+                await paced(row, prompt, cache=False, indexes=[index] if enabled else [], retrieve=enabled)
+            if args.keyword_context and q["kind"] == "paraphrase":
+                row = {"id": f"{q['id']}-rag-keyword-context", "group": "rag-keyword-context",
+                       "expected": q["answer"], "question_kind": q["kind"],
+                       "context_ids": [doc.id for doc in keyword_docs]}
+                context = "\n".join(doc.text for doc in keyword_docs)
+                await paced(row, prompt + "\n\nSupport documentation:\n" + context, cache=False, retrieve=False)
 
 
 def task_cases(base):
@@ -287,13 +318,27 @@ def task_cases(base):
     return cases
 
 
+TASK_FOLLOWUPS = [
+    ("public-static-missing", "https://example.com/", "Return the text of the first actual HTML h1. If there is no h1, return UNKNOWN. The page title and body copy do not count.", "UNKNOWN", 120),
+    ("public-budget", "https://the-internet.herokuapp.com/dynamic_loading/2", "Click Start and return the final heading after it appears.", "Hello World!", 60),
+    ("public-cancel", "https://the-internet.herokuapp.com/dynamic_loading/2", "Click Start and return the final heading after it appears.", "Hello World!", 120),
+]
+
+
 async def tasks_suite(client, run, args, base):
-    for ident, url, goal, expected, runtime in task_cases(base)[:args.task_count]:
-        limits = {"max_runtime_seconds": runtime, "max_cost_usd": 0.15}
+    cases = task_cases(base)
+    if args.task_case:
+        by_id = {case[0]: case for case in cases + TASK_FOLLOWUPS}
+        cases = [by_id[case_id] for case_id in args.task_case]
+    else:
+        cases = cases[:args.task_count]
+    for ident, url, goal, expected, runtime in cases:
+        limits = {"max_runtime_seconds": runtime, "max_cost_usd": 0.01 if ident == "public-budget" else 0.15}
+        terminal = {"public-deadline": "failed", "public-budget": "failed", "public-cancel": "cancelled"}.get(ident, "completed")
         row = {
-            "id": ident, "group": "tasks-limit-probe" if runtime == 5 else "tasks-answer",
+            "id": ident, "group": "tasks-answer" if terminal == "completed" else "tasks-limit-probe",
             "expected": expected, "url": url, "goal": goal, "limits": limits,
-            "expected_terminal": "failed" if runtime == 5 else "completed",
+            "expected_terminal": terminal,
         }
         started = time.perf_counter()
         pending = None
@@ -305,11 +350,18 @@ async def tasks_suite(client, run, args, base):
                 output_schema=SCHEMA, limits=limits, max_retries=0, timeout=25,
             )
             save(run.private / f"{ident}-handle.json", {"task_id": pending.id, "status": pending.status})
-            done = await client.tasks.wait(pending.id, timeout=runtime + 45, max_retries=0)
+            if ident == "public-cancel":
+                done = await client.tasks.cancel(pending.id, timeout=15, max_retries=0)
+                row["cancel_initial_status"] = done.status
+            if done is None or done.status not in TERMINAL:
+                done = await client.tasks.wait(pending.id, timeout=runtime + 45, max_retries=0)
         except Exception as error:
-            row.update(status="error", error=error_info(error), correct=False)
+            row.update(status="error", error=error_info(error), correct=False,
+                       request_id=getattr(error, "request_id", None))
             if pending is None:
                 run.record({**row, "total_ms": elapsed(started)})
+                if getattr(error, "status", None) == 400:
+                    continue
                 break
             try:
                 done = await client.tasks.cancel(pending.id, timeout=15, max_retries=0)
@@ -378,12 +430,17 @@ async def live(args):
         parsed = urlsplit(base)
         if base and (parsed.scheme != "https" or not parsed.hostname or parsed.username or parsed.query or parsed.fragment):
             raise SystemExit("MOSS_FIXTURE_URL must be a public HTTPS directory URL without credentials or query.")
-        if args.task_count > len(task_cases(base)):
+        allowed = {case[0] for case in task_cases(base) + TASK_FOLLOWUPS}
+        if args.task_case and (len(args.task_case) > 5 or len(set(args.task_case)) != len(args.task_case) or not set(args.task_case) <= allowed):
+            raise SystemExit("Choose up to five distinct available --task-case values.")
+        if not args.task_case and args.task_count > len(task_cases(base)):
             raise SystemExit("Supply a public MOSS_FIXTURE_URL for the additional task cases.")
     run = Run(args.mode, args.out, {
         "mode": args.mode, "repeats": args.repeats, "questions": args.questions,
-        "task_count": args.task_count, "inference_model": MODEL, "task_model": "provider default",
+        "task_count": args.task_count, "task_case": args.task_case, "inference_model": MODEL, "task_model": "provider default",
+        "rag_interval_s": args.rag_interval, "keyword_context_control": args.keyword_context,
         "python": platform.python_version(), "os": platform.system(), "moss_sdk": version("moss"),
+        "harness_sha256": hashlib.sha256(Path(__file__).read_bytes()).hexdigest(),
         "operator_observed_pre_batch_balance_usd": args.credit_balance,
         "task_model_cost_limit_usd": 0.15, "task_limits_exclude_other_possible_charges": True,
         "task_schema": SCHEMA if args.mode in {"tasks", "all"} else None,
@@ -406,10 +463,15 @@ if __name__ == "__main__":
     parser.add_argument("--repeats", type=int, choices=range(1, 6), default=2)
     parser.add_argument("--questions", type=int, choices=range(3, 31, 3), default=6)
     parser.add_argument("--task-count", type=int, choices=range(1, 11), default=2)
+    parser.add_argument("--task-case", action="append", help="Select one named case, repeat for up to five cases")
     parser.add_argument("--out", type=Path, default=ROOT / "results" / "local")
     parser.add_argument("--index-name", help="Reuse an existing index previously created by MossBench using this corpus")
+    parser.add_argument("--rag-interval", type=float, default=2.2, help="Minimum seconds between RAG generation starts")
+    parser.add_argument("--keyword-context", action="store_true", help="Add a paraphrase arm with explicit local keyword top-5 context")
     parser.add_argument("--credit-balance", type=float, help="Current credit balance in the Moss Billing portal")
     args = parser.parse_args()
+    if not 0 <= args.rag_interval <= 60:
+        parser.error("--rag-interval must be between 0 and 60 seconds.")
     if args.mode == "selftest":
         selftest()
     elif args.credit_balance is None or not 0 <= args.credit_balance <= 10:

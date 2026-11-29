@@ -1,0 +1,4 @@
+id,group,status,correct,expected,answer,question_kind,cache_allowed,ttft_ms,total_ms,sdk_retrieval_ms,provider_model,cached_input_tokens,rank,rr,provider_schema_passed,local_schema_valid,expected_terminal,cost_usd,error
+public-static-missing,tasks-answer,completed,True,UNKNOWN,UNKNOWN,,,,18448.14,,moss-balanced,,,,True,True,completed,0.053087,
+public-budget,tasks-limit-probe,failed,False,Hello World!,,,,,7472.96,,moss-balanced,,,,,False,failed,0.024504,
+public-cancel,tasks-limit-probe,cancelled,False,Hello World!,,,,,3192.58,,moss-balanced,,,,,False,cancelled,0.0,

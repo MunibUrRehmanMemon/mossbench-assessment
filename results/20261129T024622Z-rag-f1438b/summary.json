@@ -1,0 +1,130 @@
+{
+  "index-setup": {
+    "attempts": 1,
+    "statuses": {
+      "ok": 1
+    },
+    "correct": 0,
+    "scored": 0,
+    "timing": {
+      "total_ms": {
+        "n": 1,
+        "median": 4389.55,
+        "min": 4389.55,
+        "max": 4389.55
+      }
+    }
+  },
+  "local-hybrid": {
+    "attempts": 20,
+    "statuses": {
+      "ok": 20
+    },
+    "correct": 10,
+    "scored": 20,
+    "timing": {
+      "total_ms": {
+        "n": 20,
+        "median": 11.88,
+        "min": 8.87,
+        "max": 15.17
+      },
+      "sdk_retrieval_ms": {
+        "n": 20,
+        "median": 0.0,
+        "min": 0,
+        "max": 1
+      }
+    },
+    "mrr_at_5": 0.5
+  },
+  "local-keyword": {
+    "attempts": 20,
+    "statuses": {
+      "ok": 20
+    },
+    "correct": 20,
+    "scored": 20,
+    "timing": {
+      "total_ms": {
+        "n": 20,
+        "median": 0.94,
+        "min": 0.66,
+        "max": 1.27
+      },
+      "sdk_retrieval_ms": {
+        "n": 20,
+        "median": 0.0,
+        "min": 0,
+        "max": 1
+      }
+    },
+    "mrr_at_5": 0.75
+  },
+  "rag-off": {
+    "attempts": 30,
+    "statuses": {
+      "ok": 30
+    },
+    "correct": 10,
+    "scored": 30,
+    "timing": {
+      "ttft_ms": {
+        "n": 30,
+        "median": 307.91,
+        "min": 300.55,
+        "max": 790.14
+      },
+      "total_ms": {
+        "n": 30,
+        "median": 321.31,
+        "min": 312.15,
+        "max": 799.31
+      }
+    }
+  },
+  "rag-on": {
+    "attempts": 30,
+    "statuses": {
+      "ok": 30
+    },
+    "correct": 20,
+    "scored": 30,
+    "timing": {
+      "ttft_ms": {
+        "n": 30,
+        "median": 359.26,
+        "min": 349.66,
+        "max": 764.33
+      },
+      "total_ms": {
+        "n": 30,
+        "median": 381.17,
+        "min": 364.59,
+        "max": 771.94
+      }
+    }
+  },
+  "rag-keyword-context": {
+    "attempts": 10,
+    "statuses": {
+      "ok": 10
+    },
+    "correct": 10,
+    "scored": 10,
+    "timing": {
+      "ttft_ms": {
+        "n": 10,
+        "median": 311.5,
+        "min": 303.34,
+        "max": 333.77
+      },
+      "total_ms": {
+        "n": 10,
+        "median": 335.75,
+        "min": 331.44,
+        "max": 353.13
+      }
+    }
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "local_date": "2026-11-29",
+  "timezone": "Asia/Karachi",
+  "onboarding": {
+    "starting_step": 3,
+    "total_steps": 4,
+    "sample_documents": 100,
+    "tested_query": "wireless headphones under $200",
+    "displayed_search_ms": 1.7,
+    "first_hit": "Budget Wireless Headphones",
+    "completion_action": "Keep sample data for now",
+    "landing": "Configure"
+  },
+  "playground_request": {
+    "prompt": "Return exactly the word ORBIT.",
+    "answer": "ORBIT",
+    "model": "moss/fastlane-1",
+    "input_tokens": 94,
+    "output_tokens": 3,
+    "retrievals": 0,
+    "playground": {
+      "first_token_ms": 341,
+      "total_ms": 349
+    },
+    "matching_logs_row": {
+      "first_token_ms": 48,
+      "total_ms": 61
+    },
+    "correlation": "Exact request ID was used and is excluded here."
+  },
+  "paraphrase_request": {
+    "benchmark_case": "0-paraphrase-rag-on",
+    "answer": "UNKNOWN",
+    "input_tokens": 470,
+    "output_tokens": 2,
+    "matching_logs_row": {
+      "first_token_ms": 88,
+      "total_ms": 98,
+      "retrievals": 1,
+      "retrieval_estimated_usd": 0.0005,
+      "ranked_document_ids_shown": false
+    }
+  },
+  "task_limit_failure": {
+    "benchmark_case": "public-budget",
+    "requested_model_budget_usd": 0.01,
+    "portal_spend_display_usd": 0.025,
+    "portal_message": "Stopped at the spend limit before reaching the goal.",
+    "task_error_code": "budget_exceeded"
+  },
+  "billing": {
+    "starting_balance_usd": 9.99,
+    "intermediate_observations_usd": [
+      9.77,
+      9.73,
+      9.69
+    ],
+    "final_balance_usd": 9.55,
+    "auto_reload": false,
+    "payment_method_present": false
+  },
+  "static_source_check": {
+    "url": "https://example.com/",
+    "http_status": 200,
+    "html_title": "Example Domain",
+    "h1_count": 0,
+    "method": "Independent HTTPS GET and HTML heading check after observing the mismatch."
+  }
+}

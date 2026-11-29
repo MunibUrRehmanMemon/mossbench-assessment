@@ -1,0 +1,27 @@
+{
+  "tasks-answer": {
+    "attempts": 4,
+    "statuses": {
+      "completed": 4
+    },
+    "correct": 3,
+    "scored": 4,
+    "timing": {
+      "total_ms": {
+        "n": 4,
+        "median": 19937.98,
+        "min": 18750.22,
+        "max": 23913.53
+      }
+    }
+  },
+  "tasks-limit-probe": {
+    "attempts": 1,
+    "statuses": {
+      "error": 1
+    },
+    "correct": 0,
+    "scored": 1,
+    "timing": {}
+  }
+}

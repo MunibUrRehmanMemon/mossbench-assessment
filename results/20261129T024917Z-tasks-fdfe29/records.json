@@ -1,0 +1,97 @@
+[
+  {
+    "id": "public-static-missing",
+    "group": "tasks-answer",
+    "expected": "UNKNOWN",
+    "url": "https://example.com/",
+    "goal": "Return the text of the first actual HTML h1. If there is no h1, return UNKNOWN. The page title and body copy do not count.",
+    "limits": {
+      "max_runtime_seconds": 120,
+      "max_cost_usd": 0.15
+    },
+    "expected_terminal": "completed",
+    "total_ms": 18448.14,
+    "status": "completed",
+    "answer": "UNKNOWN",
+    "local_schema_valid": true,
+    "provider_schema_passed": true,
+    "verification_method": "output_schema",
+    "provider_model": "moss-balanced",
+    "service_limits": {
+      "max_cost_usd": 0.15,
+      "max_runtime_seconds": 120
+    },
+    "terminal_matches": true,
+    "correct": true,
+    "cost_usd": 0.053087,
+    "browser_minutes": 0.23,
+    "model_calls": 4,
+    "trace_available": true,
+    "trace_captured": true
+  },
+  {
+    "id": "public-budget",
+    "group": "tasks-limit-probe",
+    "expected": "Hello World!",
+    "url": "https://the-internet.herokuapp.com/dynamic_loading/2",
+    "goal": "Click Start and return the final heading after it appears.",
+    "limits": {
+      "max_runtime_seconds": 60,
+      "max_cost_usd": 0.01
+    },
+    "expected_terminal": "failed",
+    "total_ms": 7472.96,
+    "status": "failed",
+    "answer": null,
+    "local_schema_valid": false,
+    "provider_schema_passed": null,
+    "verification_method": null,
+    "provider_model": "moss-balanced",
+    "service_limits": {
+      "max_cost_usd": 0.01,
+      "max_runtime_seconds": 60
+    },
+    "terminal_matches": true,
+    "correct": false,
+    "cost_usd": 0.024504,
+    "browser_minutes": 0.1,
+    "model_calls": 2,
+    "trace_available": true,
+    "task_error": {
+      "code": "budget_exceeded",
+      "message": "Spent $0.02"
+    },
+    "trace_captured": true
+  },
+  {
+    "id": "public-cancel",
+    "group": "tasks-limit-probe",
+    "expected": "Hello World!",
+    "url": "https://the-internet.herokuapp.com/dynamic_loading/2",
+    "goal": "Click Start and return the final heading after it appears.",
+    "limits": {
+      "max_runtime_seconds": 120,
+      "max_cost_usd": 0.15
+    },
+    "expected_terminal": "cancelled",
+    "cancel_initial_status": "running",
+    "total_ms": 3192.58,
+    "status": "cancelled",
+    "answer": null,
+    "local_schema_valid": false,
+    "provider_schema_passed": null,
+    "verification_method": null,
+    "provider_model": "moss-balanced",
+    "service_limits": {
+      "max_cost_usd": 0.15,
+      "max_runtime_seconds": 120
+    },
+    "terminal_matches": true,
+    "correct": false,
+    "cost_usd": 0.0,
+    "browser_minutes": 0.04,
+    "model_calls": 0,
+    "trace_available": true,
+    "trace_captured": true
+  }
+]

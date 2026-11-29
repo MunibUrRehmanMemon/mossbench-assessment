@@ -1,0 +1,99 @@
+{
+  "cache-disabled": {
+    "attempts": 5,
+    "statuses": {
+      "ok": 5
+    },
+    "correct": 5,
+    "scored": 5,
+    "timing": {
+      "ttft_ms": {
+        "n": 5,
+        "median": 302.66,
+        "min": 300.92,
+        "max": 997.34
+      },
+      "total_ms": {
+        "n": 5,
+        "median": 317.96,
+        "min": 316.71,
+        "max": 999.94
+      }
+    }
+  },
+  "cache-allowed": {
+    "attempts": 5,
+    "statuses": {
+      "ok": 5
+    },
+    "correct": 5,
+    "scored": 5,
+    "timing": {
+      "ttft_ms": {
+        "n": 5,
+        "median": 297.53,
+        "min": 250.7,
+        "max": 633.82
+      },
+      "total_ms": {
+        "n": 5,
+        "median": 298.83,
+        "min": 265.61,
+        "max": 645.89
+      }
+    }
+  },
+  "concurrency-1": {
+    "attempts": 1,
+    "statuses": {
+      "ok": 1
+    },
+    "correct": 1,
+    "scored": 1,
+    "timing": {
+      "ttft_ms": {
+        "n": 1,
+        "median": 303.23,
+        "min": 303.23,
+        "max": 303.23
+      },
+      "total_ms": {
+        "n": 1,
+        "median": 319.85,
+        "min": 319.85,
+        "max": 319.85
+      }
+    }
+  },
+  "concurrency-3": {
+    "attempts": 3,
+    "statuses": {
+      "ok": 3
+    },
+    "correct": 3,
+    "scored": 3,
+    "timing": {
+      "ttft_ms": {
+        "n": 3,
+        "median": 590.03,
+        "min": 303.33,
+        "max": 979.96
+      },
+      "total_ms": {
+        "n": 3,
+        "median": 601.28,
+        "min": 319.67,
+        "max": 992.24
+      }
+    }
+  },
+  "inference-validation": {
+    "attempts": 2,
+    "statuses": {
+      "rejected": 2
+    },
+    "correct": 0,
+    "scored": 0,
+    "timing": {}
+  }
+}

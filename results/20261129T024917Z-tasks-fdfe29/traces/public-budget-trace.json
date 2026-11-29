@@ -1,0 +1,22 @@
+{
+  "source": "Moss SDK tasks.trace()",
+  "kind": "projected timeline",
+  "reported_step_count": 1,
+  "screenshot_count": 0,
+  "timeline": [
+    {
+      "step": 1,
+      "seconds_since_first_recorded_event": 0.0,
+      "kind": "text",
+      "tool": null,
+      "site": null
+    },
+    {
+      "step": 2,
+      "seconds_since_first_recorded_event": 0.189,
+      "kind": "tool",
+      "tool": "skill",
+      "site": null
+    }
+  ]
+}
